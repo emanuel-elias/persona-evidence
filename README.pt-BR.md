@@ -11,6 +11,33 @@
 
 ![Persona Evidence](docs/_static/page.pt.png)
 
+## Objetivo
+
+O objetivo é **democratizar o uso de soluções de IA na simulação de pessoas e organizações**: explicar em linguagem simples o que já foi testado, o que funcionou e o que não funcionou, para que qualquer pessoa ou equipe possa decidir quando usar.
+
+O potencial está em errar cedo e barato: treinar equipes, melhorar textos e serviços e descartar ideias fracas **antes** de gastar com pesquisa, produção ou campanha. A decisão final continua com pessoas reais.
+
+## Aplicações práticas
+
+| Área | O que dá para testar antes | O que já foi observado |
+|---|---|---|
+| **Formação de médicos** | O estudante entrevista um paciente simulado e treina o diagnóstico | Com retorno da IA, a nota de raciocínio clínico foi de 3,28 para 3,60, de 5. Sem retorno, não melhorou. Foram 21 estudantes. [Brügge et al. (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11605890) |
+| **Serviços de saúde** | Se pacientes diferentes entendem um resumo de alta ou uma orientação | Os autores recomendam como triagem, junto com a avaliação de pessoas. [Ma et al. (2026)](https://www.jmir.org/2026/1/e89003) |
+| **Saúde pública** | Como cada mensagem muda a hesitação em vacinar | Erro médio de 2,82% na melhor simulação. Dois modelos começaram a mais de 20% da taxa real. [Hou et al. (2025)](https://arxiv.org/pdf/2503.09639) |
+| **Farmácia e medicamentos** | Clareza da bula, motivos para parar o tratamento e lembretes | Uma rede de farmácias estudou o tema com dados de 400.000 pessoas. A reportagem não diz o resultado. [Muppidi (The New York Times, 2026)](https://www.thestar.com.my/tech/tech-news/2026/07/31/to-know-what-your-customers-think-just-ask-their-ai-twins) |
+| **Embalagem** | Quais versões levar para a pesquisa com pessoas | Comparação de notas da IA e de pessoas em 80 embalagens. Indicada para a primeira seleção. [Zhong et al. (2026)](https://dl.acm.org/doi/full/10.1145/3844212.3844265) |
+| **Produtos** | Quais ideias merecem uma pesquisa real | Chegou a 90% da confiabilidade de repetir a pesquisa com pessoas. [Maier, Aslak, Fiaschi et al. (2025)](https://arxiv.org/abs/2510.08338) |
+| **Testes A/B** | Qual versão de uma página deve vencer | Acertou o lado vencedor em 78% de 40 testes reais. [Benomar, Perelli, Łajewska e Mansour (2026)](https://arxiv.org/pdf/2609.01038) |
+| **UX** | Roteiros, hipóteses e primeiras entrevistas | Concordou com as pessoas no termo mais comum, mas variou muito menos. [Banawa (Nielsen Norman Group, 2026)](https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/) |
+| **Anúncios e marca** | Quais anúncios e imagens recebem a verba | Erro de 27,9% nos cliques de um produto já testado, e de 461% em um produto novo. [Choi, Lee, Seo, Lee e Choi (2026)](https://arxiv.org/pdf/2612.27857) |
+| **Organizações** | Como funcionários podem responder a uma pesquisa interna | Acertou a direção das relações, mas métodos estatísticos sem IA foram iguais ou melhores. [Lukauskas e Šarkauskaitė (2026)](https://arxiv.org/abs/2608.14606) |
+| **Finanças** | Pesquisas grandes com investidores | Uma pesquisa com 3.600 pessoas, que leva seis meses, foi recriada em um dia. Relato da empresa. [Babcic, Hamaloglu e Munshi (EY, 2025)](https://www.ey.com/en_cv/insights/wealth-asset-management/how-ai-simulation-accelerates-growth-in-wealth-and-asset-management) |
+| **Opinião pública** | O que grupos da população podem pensar | Com adultos do Brasil, do Chile e da França, nenhuma condição reproduziu bem as respostas. [Fuentes-Jofre e Candia (2026)](https://arxiv.org/abs/2611.28383) |
+
+As personas simulam **respostas e opiniões, não o efeito de um remédio no corpo**. Elas não substituem ensaio clínico, diagnóstico nem testes farmacológicos. Podem ajudar no que está em volta: clareza dos textos, dúvidas dos pacientes e treino das equipes. Veja mais em [Objetivo e aplicações](docs/pt/applications.md).
+
+## O que há na plataforma
+
 | Na plataforma | O que você encontra |
 |---|---|
 | Início | Uma barra de conversa para perguntar sobre personas sintéticas e os estudos |

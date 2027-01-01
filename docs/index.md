@@ -2,6 +2,8 @@
 
 **A platform to analyze research on the simulation of people and personas with AI.** It brings together 20 studies, crosses their results with language models and shows the source of every statement.
 
+The goal is to **democratize the use of AI solutions to simulate people and organizations**: to explain in simple language what has been tested, what worked and what did not, so that any person or team can decide when to use it.
+
 ![Persona Evidence](_static/page.png)
 
 ```bash
@@ -11,6 +13,7 @@ pev serve
 
 Open <http://localhost:8020>.
 
+- [Goal and applications](applications.md)
 - [What a synthetic persona is](concept.md)
 - [Talk to the AI](ai.md)
 - [Synthesis and conversation](insights.md)
@@ -22,6 +25,7 @@ Open <http://localhost:8020>.
 ```{toctree}
 :hidden:
 
+applications
 concept
 ai
 insights
