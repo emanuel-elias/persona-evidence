@@ -141,4 +141,12 @@ pev update                # rascunha fichas, para você corrigir e aceitar
 | `src/persona_evidence/` | O código |
 | `docs/` | Documentação em inglês e português |
 
+## Author
+
+**Emanuel Elias**
+
+<https://emanuelelias.eng.br/>
+
+<https://www.linkedin.com/in/emanuel-elias/>
+
 Código e fichas: MIT. Os artigos são dos autores, e aqui ficam só os links e resumos curtos.
