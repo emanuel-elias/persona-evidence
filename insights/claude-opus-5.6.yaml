@@ -1,0 +1,246 @@
+model: claude-opus-5.6
+checker: null
+created: '2027-01-01'
+proposed: null
+insights:
+- title:
+    en: The AI's answers vary less than people's
+    pt: As respostas da IA variam menos que as das pessoas
+  facts:
+  - study: peng-2025
+    side: for
+    text:
+      en: The answers varied less than people's in 154 of 164 outcomes measured.
+      pt: As respostas variaram menos que as das pessoas em 154 de 164 resultados medidos.
+  - study: lukauskas-2026
+    side: for
+    text:
+      en: The answers of each respondent had a standard deviation of 0.79 in the models and 1.19 in people.
+      pt: As respostas de cada participante tiveram desvio padrão de 0,79 nos modelos e 1,19 nas pessoas.
+  - study: fuentes-jofre-2026
+    side: for
+    text:
+      en: The variance of the AI was only 0.4% to 10.5% of the human variance, in Chile, France and Brazil.
+      pt: A variância da IA foi só de 0,4% a 10,5% da variância humana, no Chile, na França e no Brasil.
+  - study: bisbee-2024
+    side: for
+    text:
+      en: Standard deviations far smaller than those of the real survey.
+      pt: Desvios padrão muito menores que os da pesquisa real.
+  - study: li-das-man-2025
+    side: for
+    text:
+      en: Minority opinions were underrepresented.
+      pt: As opiniões minoritárias foram pouco representadas.
+  - study: wang-2025
+    side: for
+    text:
+      en: Less diverse answers than those of 3,200 participants.
+      pt: Respostas menos diversas que as de 3.200 participantes.
+  - study: banawa-2026
+    side: for
+    text:
+      en: For the same question, the AI used about a dozen different labels and people more than 50.
+      pt: Para a mesma pergunta, a IA usou cerca de uma dúzia de rótulos diferentes, e as pessoas, mais
+        de 50.
+  - study: maier-2025
+    side: against
+    text:
+      en: 'When the AI answered in text instead of with a number, its answers were distributed almost
+        like people''s: KS similarity above 0.85, on a scale from 0 to 1 where 1 means equal.'
+      pt: 'Quando a IA respondeu em texto, e não com um número, as respostas se distribuíram quase como
+        as das pessoas: semelhança KS acima de 0,85, em uma escala de 0 a 1 em que 1 significa igual.'
+  note: null
+- title:
+    en: A close average does not mean a faithful simulation
+    pt: Uma média próxima não significa uma simulação fiel
+  facts:
+  - study: bisbee-2024
+    side: for
+    text:
+      en: The averages were close, but 48% of the regression coefficients were significantly different.
+      pt: As médias ficaram próximas, mas 48% dos coeficientes de regressão foram significativamente diferentes.
+  - study: chidichimo-2026
+    side: for
+    text:
+      en: Synthetic surveys can match averages and misrepresent the differences between people.
+      pt: Pesquisas sintéticas podem acertar médias e representar mal as diferenças entre pessoas.
+  - study: peng-2025
+    side: for
+    text:
+      en: 74.8% of right answers, but a correlation of only 0.20 with each person, where 1 would be a
+        perfect relation.
+      pt: 74,8% de acerto, mas correlação de só 0,20 com cada pessoa, em que 1 seria relação perfeita.
+  note: null
+- title:
+    en: Studies disagree on how much the person's real data helps
+    pt: Os estudos divergem sobre o quanto os dados reais da pessoa ajudam
+  facts:
+  - study: park-2024
+    side: for
+    text:
+      en: With interviews and surveys of the person, right answers went from 60.4% to 72.8%.
+      pt: Com entrevistas e questionários da pessoa, o acerto foi de 60,4% para 72,8%.
+  - study: kinzinger-2026
+    side: for
+    text:
+      en: Quality rose with more information about the person, with smaller gains at the end.
+      pt: A qualidade subiu com mais informação sobre a pessoa, com ganhos menores no fim.
+  - study: peng-2025
+    side: against
+    text:
+      en: 74.8% of right answers with personal data and 73.4% without.
+      pt: 74,8% de acerto com dados pessoais e 73,4% sem.
+  - study: chidichimo-2026
+    side: against
+    text:
+      en: Richer profiles improved some models and worsened others.
+      pt: Perfis mais ricos melhoraram alguns modelos e pioraram outros.
+  - study: li-catch-2025
+    side: against
+    text:
+      en: When the AI itself wrote the details, the simulated vote moved away from the real one.
+      pt: Quando a própria IA escreveu os detalhes, o voto simulado se afastou do real.
+  note: null
+- title:
+    en: The direction was often right, but the size was not
+    pt: A direção muitas vezes estava certa, mas o tamanho não
+  facts:
+  - study: ashokkumar-2026
+    side: for
+    text:
+      en: Strong correlation with the real effects, but the size was overestimated.
+      pt: Correlação forte com os efeitos reais, mas o tamanho foi superestimado.
+  - study: lukauskas-2026
+    side: for
+    text:
+      en: The direction of the relations was right, but the answers were less spread.
+      pt: A direção das relações estava certa, mas as respostas variaram menos.
+  - study: brand-2023
+    side: against
+    text:
+      en: In some cases, even the sign of the estimate was wrong.
+      pt: Em alguns casos, até o sinal da estimativa estava errado.
+  - study: bisbee-2024
+    side: against
+    text:
+      en: Among the regression coefficients that were different, 32% had the opposite sign.
+      pt: Entre os coeficientes de regressão diferentes, 32% tinham o sinal trocado.
+  note: null
+- title:
+    en: In some studies, a simpler alternative came close to the AI persona
+    pt: Em alguns estudos, uma alternativa mais simples chegou perto da persona de IA
+  facts:
+  - study: morocho-2026
+    side: for
+    text:
+      en: Similarity index of 0.398 with a persona and 0.391 without, where a higher value is closer to
+        people (Qwen3-4B).
+      pt: Índice de semelhança de 0,398 com persona e 0,391 sem, em que um valor maior fica mais perto
+        das pessoas (Qwen3-4B).
+  - study: lukauskas-2026
+    side: for
+    text:
+      en: Similarity score (PSS) of 0.81 in the best model and 0.82 in a statistical method without AI.
+        Real answers reach 0.89.
+      pt: Índice de semelhança (PSS) de 0,81 no melhor modelo e 0,82 em um método estatístico sem IA.
+        As respostas reais chegam a 0,89.
+  - study: peng-2025
+    side: for
+    text:
+      en: 73.4% of right answers with an empty persona and 74.8% with the full one.
+      pt: 73,4% de acerto com a persona vazia e 74,8% com a completa.
+  - study: park-2024
+    side: against
+    text:
+      en: 72.8% of right answers with rich data, against 60.4% with demographic data only.
+      pt: 72,8% de acerto com dados ricos, contra 60,4% só com dados demográficos.
+  - study: kinzinger-2026
+    side: against
+    text:
+      en: 78.8% of right answers in the best setup, against 65% to 66% without persona content (Qwen 3).
+      pt: 78,8% de acerto na melhor configuração, contra 65% a 66% sem conteúdo de persona (Qwen 3).
+  note: null
+- title:
+    en: The way of asking changes the result
+    pt: O jeito de perguntar muda o resultado
+  facts:
+  - study: maier-2025
+    side: for
+    text:
+      en: Asking GPT-4o for the number gave a KS similarity of 0.26 to people's answers. Asking for text,
+        it passed 0.85 (1 means equal).
+      pt: Pedir o número ao GPT-4o deu semelhança KS de 0,26 com as respostas das pessoas. Pedindo texto,
+        passou de 0,85 (1 significa igual).
+  - study: aguiar-2027
+    side: for
+    text:
+      en: In one question about Brazil, changing the prompt reduced the distance from the real survey
+        (JSD) from 0.525 to 0.121, where 0 means equal.
+      pt: Em uma pergunta sobre o Brasil, mudar o prompt reduziu a distância da pesquisa real (JSD) de
+        0,525 para 0,121, em que 0 significa igual.
+  - study: fuentes-jofre-2026
+    side: for
+    text:
+      en: Reversing the order of the proposals changed 12.3% to 31.2% of the choices.
+      pt: Inverter a ordem das propostas mudou de 12,3% a 31,2% das escolhas.
+  - study: dominguez-olmedo-2024
+    side: for
+    text:
+      en: In 43 models, the order and the labels of the options influenced the answers.
+      pt: Em 43 modelos, a ordem e as letras das opções influenciaram as respostas.
+  - study: bisbee-2024
+    side: for
+    text:
+      en: The same prompt gave other results months later.
+      pt: O mesmo prompt deu outros resultados meses depois.
+  note: null
+- title:
+    en: The three studies that worked used data from the United States
+    pt: Os três estudos que funcionaram usaram dados dos Estados Unidos
+  facts:
+  - study: argyle-2023
+    side: for
+    text:
+      en: Worked with US surveys.
+      pt: Funcionou com pesquisas dos EUA.
+  - study: maier-2025
+    side: for
+    text:
+      en: Worked with 57 product surveys in the USA.
+      pt: Funcionou com 57 pesquisas de produtos nos EUA.
+  - study: ashokkumar-2026
+    side: for
+    text:
+      en: Worked with 70 experiments in the USA.
+      pt: Funcionou com 70 experimentos nos EUA.
+  - study: aguiar-2027
+    side: for
+    text:
+      en: 'Brazil: worked in part.'
+      pt: 'Brasil: funcionou em parte.'
+  - study: kinzinger-2026
+    side: for
+    text:
+      en: 'Germany: worked in part.'
+      pt: 'Alemanha: funcionou em parte.'
+  - study: von-der-heyde-2025
+    side: for
+    text:
+      en: 'Germany: did not work.'
+      pt: 'Alemanha: não funcionou.'
+  - study: lukauskas-2026
+    side: for
+    text:
+      en: 'Lithuania: did not work.'
+      pt: 'Lituânia: não funcionou.'
+  - study: fuentes-jofre-2026
+    side: for
+    text:
+      en: 'Chile, France and Brazil: did not work.'
+      pt: 'Chile, França e Brasil: não funcionou.'
+  note:
+    en: The studies used different methods, models and questions, so this does not prove that the country
+      is the cause.
+    pt: Os estudos usaram métodos, modelos e perguntas diferentes, então isso não prova que o país é a
+      causa.

@@ -1,0 +1,61 @@
+id: peng-2025
+title: 'Digital Twins as Funhouse Mirrors: Five Key Distortions'
+authors: Peng, Gui, Brucks, Toubia et al.
+year: 2025
+url: https://arxiv.org/abs/2509.19088
+status: preprint
+uses:
+- individuals
+- experiments
+country:
+- USA
+models: GPT-4.1, GPT-5, DeepSeek, Gemini and others
+result: failed
+finding:
+  en: The personas were only modestly more accurate than the same AI without personal data, and their
+    answers had a weak correlation with those of each person.
+  pt: As personas foram só um pouco mais precisas que a mesma IA sem dados pessoais, e suas respostas
+    tiveram correlação fraca com as de cada pessoa.
+numbers:
+- value: 74.8%
+  en: right answers with the full persona
+  pt: de acerto com a persona completa
+- value: 73.4%
+  en: right answers with an empty persona
+  pt: de acerto com a persona vazia
+- value: '0.20'
+  en: average correlation with each person. 0 means no relation and 1 means a perfect one
+  pt: de correlação média com cada pessoa. 0 significa nenhuma relação e 1, relação perfeita
+- value: '154'
+  en: of 164 outcomes had less variation than in people
+  pt: de 164 resultados tiveram menos variação que nas pessoas
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: 1,784 participants in 19 preregistered studies
+  baseline:
+    answer: 'yes'
+    why: Empty persona, demographics only, and random answers
+  beyond_average:
+    answer: 'yes'
+    why: Compared each person with their persona
+  variation:
+    answer: 'yes'
+    why: Less varied in 154 of 164 outcomes
+  several_models:
+    answer: 'yes'
+    why: GPT-4.1, GPT-5, DeepSeek, Gemini
+  new_data:
+    answer: unknown
+read: abstract and article
+also_read: []
+checked: '2027-01-01'
+version: 4
+note: null
+reviewed_by: null
+challenges:
+- theme: groups
+  text:
+    en: The personas were more accurate for people with higher education, higher income and moderate views.
+    pt: As personas foram mais precisas para pessoas com mais escolaridade, mais renda e opiniões moderadas.

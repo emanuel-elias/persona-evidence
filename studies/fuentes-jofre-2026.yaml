@@ -1,0 +1,59 @@
+id: fuentes-jofre-2026
+title: Language models compress human preference geometry while political structure remains prompt-sensitive
+authors: Fuentes-Jofre and Candia
+year: 2026
+url: https://arxiv.org/abs/2611.28383
+status: preprint
+uses:
+- opinion
+country:
+- Chile
+- France
+- Brazil
+models: Three open-weight model families
+result: failed
+finding:
+  en: No tested condition reproduced at the same time the individual choices, the diversity of the population
+    and its political organization.
+  pt: Nenhuma condição testada reproduziu ao mesmo tempo as escolhas individuais, a diversidade da população
+    e sua organização política.
+numbers:
+- value: '434'
+  en: Brazilian adults, besides 1,991 Chilean and 843 French
+  pt: adultos brasileiros, além de 1.991 chilenos e 843 franceses
+- value: 0.4% to 10.5%
+  en: of the human variance, in the main comparisons
+  pt: da variância humana, nas comparações principais
+- value: 12.3% to 31.2%
+  en: of the choices changed when the order of the proposals was reversed
+  pt: das escolhas mudaram ao inverter a ordem das propostas
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: Adults in Chile, France and Brazil
+  baseline:
+    answer: unknown
+  beyond_average:
+    answer: 'yes'
+    why: Individual choices and political organization
+  variation:
+    answer: 'yes'
+    why: Below human variance in all 270 comparisons
+  several_models:
+    answer: 'yes'
+    why: Three model families
+  new_data:
+    answer: unknown
+read: abstract
+also_read:
+- https://arxivsignals.io/papers/2611.28383
+checked: '2027-01-01'
+version: null
+note: null
+reviewed_by: null
+challenges:
+- theme: repeat
+  text:
+    en: Labeling the ends of the political scale was enough to change 20.5% to 28.1% of the choices.
+    pt: Dar nome às pontas da escala política bastou para mudar de 20,5% a 28,1% das escolhas.

@@ -1,0 +1,57 @@
+id: bisbee-2024
+title: Synthetic Replacements for Human Survey Data? The Perils of Large Language Models
+authors: Bisbee, Clinton, Dorff, Kenkel and Larson
+year: 2024
+url: https://doi.org/10.1017/pan.2024.5
+status: peer-reviewed
+uses:
+- opinion
+- statistics
+country:
+- USA
+models: ChatGPT 3.5 Turbo, with parts repeated in ChatGPT 4.0 and Falcon-40B-Instruct
+result: failed
+finding:
+  en: The averages were close to the real survey, but the answers varied less and many relations between
+    variables were different. The same prompt gave other results months later.
+  pt: As médias ficaram próximas da pesquisa real, mas as respostas variaram menos e muitas relações entre
+    variáveis saíram diferentes. O mesmo prompt deu outros resultados meses depois.
+numbers:
+- value: 48%
+  en: of the coefficients were significantly different from the real ones
+  pt: dos coeficientes foram significativamente diferentes dos reais
+- value: 32%
+  en: of those had the opposite sign
+  pt: desses tinham o sinal trocado
+- value: 7,530
+  en: real respondents (ANES 2016 and 2020)
+  pt: pessoas reais (ANES 2016 e 2020)
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: ANES 2016 and 2020, 7,530 respondents
+  baseline:
+    answer: unknown
+  beyond_average:
+    answer: 'yes'
+    why: Compared regression coefficients and partisan groups
+  variation:
+    answer: 'yes'
+    why: Standard deviations far smaller than the real ones
+  several_models:
+    answer: 'yes'
+    why: ChatGPT 3.5 and 4.0, and Falcon-40B-Instruct
+  new_data:
+    answer: unknown
+read: abstract and article
+also_read: []
+checked: '2027-01-01'
+version: null
+note: null
+reviewed_by: null
+challenges:
+- theme: repeat
+  text:
+    en: Small changes in the prompt, and the passing of time, change the results.
+    pt: Pequenas mudanças no prompt, e a passagem do tempo, mudam os resultados.

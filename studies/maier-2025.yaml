@@ -1,0 +1,56 @@
+id: maier-2025
+title: LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings
+authors: Maier, Aslak, Fiaschi et al.
+year: 2025
+url: https://arxiv.org/abs/2510.08338
+status: preprint
+uses:
+- market
+country:
+- USA
+models: GPT-4o, Gemini 2.0 Flash
+result: worked
+finding:
+  en: Asking for an opinion in text and converting it to a 1 to 5 scale gave answers distributed like
+    the real ones. Asking directly for the number gave unrealistic distributions.
+  pt: Pedir a opinião em texto e convertê-la para uma escala de 1 a 5 deu respostas distribuídas como
+    as reais. Pedir o número direto deu distribuições irreais.
+numbers:
+- value: 90%
+  en: of the reliability of repeating the survey with people
+  pt: da confiabilidade de repetir a pesquisa com pessoas
+- value: '> 0.85'
+  en: KS similarity between the answers of the AI and of people, with the text method. It goes from 0
+    to 1, and 1 means equal distributions
+  pt: de semelhança KS entre as respostas da IA e das pessoas, com o método de texto. Vai de 0 a 1, e
+    1 significa distribuições iguais
+- value: '0.26'
+  en: KS similarity when asking GPT-4o directly for the number
+  pt: de semelhança KS ao pedir o número direto ao GPT-4o
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: 9,300 participants in 57 product surveys
+  baseline:
+    answer: 'yes'
+    why: Direct number, and a LightGBM model trained on the surveys
+  beyond_average:
+    answer: unknown
+  variation:
+    answer: 'yes'
+    why: Compared the distributions
+  several_models:
+    answer: 'yes'
+    why: GPT-4o and Gemini 2.0 Flash
+  new_data:
+    answer: unknown
+read: abstract and article
+also_read: []
+checked: '2027-01-01'
+version: 3
+note:
+  en: Personal care products only. The authors work at PyMC Labs and Colgate-Palmolive.
+  pt: Só produtos de cuidado pessoal. Os autores trabalham na PyMC Labs e na Colgate-Palmolive.
+reviewed_by: null
+challenges: []

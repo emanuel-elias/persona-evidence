@@ -1,0 +1,13 @@
+.language-button {
+  display: inline-block;
+  margin: 1rem 0;
+  padding: 0.45rem 1.1rem;
+  border-radius: 1.4rem;
+  background: #1446a0;
+  color: #fff !important;
+  font-weight: 700;
+  text-decoration: none !important;
+}
+.language-button:hover { background: #0e3579; }
+.language-button:focus-visible { outline: 3px solid #ffcf3f; outline-offset: 2px; }
+.bottom-of-page .left-details { display: block; text-align: left; line-height: 1.8; overflow-wrap: anywhere; }

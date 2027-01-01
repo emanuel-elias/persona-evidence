@@ -1,0 +1,30 @@
+name: Pages
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e ".[docs]"
+      - run: pev excerpts   # original sentences; the page works without them
+        continue-on-error: true
+      - run: pev build
+      - run: python docs/build.py
+      - run: cp -r docs/_build/html site/docs
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: { pages: write, id-token: write }
+    environment: { name: github-pages }
+    steps:
+      - uses: actions/deploy-pages@v4

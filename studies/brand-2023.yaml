@@ -1,0 +1,54 @@
+id: brand-2023
+title: Using LLMs for Market Research
+authors: Brand, Israeli and Ngwe
+year: 2023
+url: https://papers.ssrn.com/abstract=4395751
+status: working-paper
+uses:
+- market
+country:
+- Not stated
+models: Several LLMs, not named in the abstract
+result: partly
+finding:
+  en: Estimates of how much people would pay were sometimes comparable to those of human studies, but
+    often inaccurate and in some cases had the wrong sign. Training with earlier surveys improved new
+    features, not new product categories.
+  pt: As estimativas de quanto as pessoas pagariam às vezes foram comparáveis às de estudos com humanos,
+    mas muitas vezes imprecisas e em alguns casos com o sinal errado. Treinar com pesquisas anteriores
+    melhorou recursos novos, mas não categorias novas de produto.
+numbers: []
+recommendation:
+  en: Use LLMs to supplement human studies, not to replace them.
+  pt: Usar LLMs para complementar estudos com pessoas, não para substituí-los.
+checks:
+  real_people:
+    answer: 'yes'
+    why: Compared with human studies
+  baseline:
+    answer: 'yes'
+    why: With and without training on earlier surveys
+  beyond_average:
+    answer: unknown
+  variation:
+    answer: unknown
+  several_models:
+    answer: 'yes'
+    why: The abstract mentions different LLMs
+  new_data:
+    answer: unknown
+read: abstract
+also_read: []
+checked: '2027-01-01'
+version: null
+note:
+  en: This record follows the revision of April 2026.
+  pt: Esta ficha segue a revisão de abril de 2026.
+reviewed_by: null
+challenges:
+- theme: validate
+  text:
+    en: Training with earlier surveys did not help with new product categories or differences between
+      customer segments.
+    pt: Treinar com pesquisas anteriores não ajudou em categorias novas de produto nem nas diferenças
+      entre segmentos de clientes.

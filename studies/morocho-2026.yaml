@@ -1,0 +1,59 @@
+id: morocho-2026
+title: Assessing the Reliability of Persona-Conditioned LLMs as Synthetic Survey Respondents
+authors: Taday Morocho, Cima, Fagni, Avvenuti and Cresci
+year: 2026
+url: https://arxiv.org/abs/2602.18462
+status: peer-reviewed
+uses:
+- opinion
+- groups
+country:
+- USA
+models: Llama-2-13B, Qwen3-4B
+result: failed
+finding:
+  en: Adding a persona brought no clear overall improvement and in many cases made the results worse.
+    Underrepresented subgroups were distorted the most.
+  pt: Acrescentar uma persona não trouxe melhora geral clara e em muitos casos piorou o resultado. Os
+    subgrupos pouco representados foram os mais distorcidos.
+numbers:
+- value: '0.398'
+  en: similarity index (hard similarity) with a persona, Qwen3-4B. The higher, the closer to the real
+    answers
+  pt: no índice de semelhança (hard similarity) com persona, Qwen3-4B. Quanto maior, mais perto das respostas
+    reais
+- value: '0.391'
+  en: on the same index without a persona, Qwen3-4B
+  pt: no mesmo índice sem persona, Qwen3-4B
+- value: '0.273'
+  en: on the same index for random answers
+  pt: no mesmo índice para respostas ao acaso
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: World Values Survey, US respondents, 31 items
+  baseline:
+    answer: 'yes'
+    why: Same model without persona, and random answers
+  beyond_average:
+    answer: 'yes'
+    why: Analyzed subgroups and single items
+  variation:
+    answer: unknown
+  several_models:
+    answer: 'yes'
+    why: Two models
+  new_data:
+    answer: unknown
+read: abstract and article
+also_read: []
+checked: '2027-01-01'
+version: 1
+note: null
+reviewed_by: null
+challenges:
+- theme: groups
+  text:
+    en: Demographic profiles can move the error from one group to another and mislead later analyses.
+    pt: Perfis demográficos podem passar o erro de um grupo para outro e enganar análises posteriores.

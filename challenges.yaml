@@ -1,0 +1,19 @@
+# Themes of the challenges that the studies point out. The texts are in each record.
+- id: groups
+  en: Represent every group of people
+  pt: Representar todos os grupos de pessoas
+- id: repeat
+  en: Get the same result again
+  pt: Repetir o mesmo resultado
+- id: validate
+  en: Validate for each subject and country
+  pt: Validar para cada assunto e país
+- id: statistics
+  en: Calculate uncertainty correctly
+  pt: Calcular a incerteza do jeito certo
+- id: personas
+  en: Build good personas
+  pt: Construir boas personas
+- id: responsible
+  en: Use it responsibly
+  pt: Usar com responsabilidade

@@ -1,0 +1,63 @@
+id: park-2024
+title: AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion
+authors: Park et al.
+year: 2024
+url: https://arxiv.org/abs/2411.10109
+status: preprint
+uses:
+- individuals
+- opinion
+country:
+- USA
+models: Frontier models and a fine-tuned open-weight model
+result: partly
+finding:
+  en: Interviews and survey answers of each person made the simulation more accurate than demographic
+    data alone. They did not improve the prediction of economic choices, and distortions were reduced
+    but not eliminated.
+  pt: Entrevistas e respostas de cada pessoa deixaram a simulação mais precisa do que só dados demográficos.
+    Elas não melhoraram a previsão de escolhas econômicas, e as distorções diminuíram, mas não acabaram.
+numbers:
+- value: 72.8%
+  en: accuracy with interviews and surveys
+  pt: de acerto com entrevistas e questionários
+- value: 60.4%
+  en: with demographic data only
+  pt: só com dados demográficos
+- value: 79.5%
+  en: agreement of people with their own answers two weeks later
+  pt: de concordância das pessoas com as próprias respostas duas semanas depois
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: 1,052 adults in the USA
+  baseline:
+    answer: 'yes'
+    why: Demographic data only, and people's own consistency
+  beyond_average:
+    answer: 'yes'
+    why: Compared person by person
+  variation:
+    answer: 'yes'
+    why: Compressed variance was one of eight distortions measured
+  several_models:
+    answer: 'yes'
+    why: Frontier and fine-tuned models
+  new_data:
+    answer: unknown
+read: abstract
+also_read: []
+checked: '2027-01-01'
+version: 4
+note:
+  en: Version 1, of November 2024, had another title (Generative Agent Simulations of 1,000 People) and
+    reported 85% of people's own consistency.
+  pt: A versão 1, de novembro de 2024, tinha outro título (Generative Agent Simulations of 1,000 People)
+    e relatava 85% da consistência das próprias pessoas.
+reviewed_by: null
+challenges:
+- theme: personas
+  text:
+    en: Neither rich data nor fine-tuning reduced the excess of rationality in economic games.
+    pt: Nem dados ricos nem ajuste fino reduziram o excesso de racionalidade em jogos econômicos.

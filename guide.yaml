@@ -1,0 +1,364 @@
+# What a synthetic persona is and how it is applied. Texts with sources came from those pages.
+# An application without evidence is only an idea, and the page says so.
+what:
+- text:
+    en: A synthetic persona is a simulated person, created with AI from data about real people. It answers
+      questions in place of a recruited participant.
+    pt: Uma persona sintética é uma pessoa simulada, criada com IA a partir de dados de pessoas reais.
+      Ela responde perguntas no lugar de um participante recrutado.
+  sources:
+  - https://societies.ai/knowledge/how-ai-persona-simulation-works
+  - https://www.thestar.com.my/tech/tech-news/2026/07/31/to-know-what-your-customers-think-just-ask-their-ai-twins
+- text:
+    en: Each persona has a profile, with characteristics such as age, income, gender and behavior. You
+      can show it an idea, a message or a product and see how it reacts, before spending on the real research.
+    pt: Cada persona tem um perfil, com características como idade, renda, gênero e comportamento. Dá
+      para mostrar a ela uma ideia, uma mensagem ou um produto e ver como reage, antes de gastar com a
+      pesquisa real.
+  sources:
+  - https://fortune.com/2026/06/17/aaru-cofounder-ned-koh-ai-startup-sales-pitch-do-not-trust-us/
+  - https://syntheticusers.com/
+- text:
+    en: When the persona also keeps memories, reflects on them and plans what to do, it works as an agent.
+      In one study, 25 agents lived in a small virtual town.
+    pt: Quando a persona também guarda lembranças, reflete sobre elas e planeja o que fazer, ela funciona
+      como um agente. Em um estudo, 25 agentes viveram em uma pequena cidade virtual.
+  sources:
+  - https://arxiv.org/abs/2304.03442/
+kinds:
+- name:
+    en: Audience persona
+    pt: Persona de público
+  text:
+    en: Represents a type of person, defined by demographic data, behavior or profession.
+    pt: Representa um tipo de pessoa, definido por dados demográficos, comportamento ou profissão.
+  sources:
+  - https://syntheticusers.com/
+- name:
+    en: Individual persona
+    pt: Persona individual
+  text:
+    en: Created from the interview of one person, to answer as that person would.
+    pt: Criada a partir da entrevista de uma pessoa, para responder como ela responderia.
+  sources:
+  - https://www.thestar.com.my/tech/tech-news/2026/07/31/to-know-what-your-customers-think-just-ask-their-ai-twins
+- name:
+    en: Society of personas
+    pt: Sociedade de personas
+  text:
+    en: Connects personas, so that one influences the opinion of the other.
+    pt: Conecta personas, para que uma influencie a opinião da outra.
+  sources:
+  - https://societies.ai/knowledge/how-ai-persona-simulation-works
+steps:
+- name:
+    en: Gather real data
+    pt: Reunir dados reais
+  text:
+    en: Surveys, interviews, public comments or the customer's own data.
+    pt: Pesquisas, entrevistas, comentários públicos ou dados do próprio cliente.
+  sources:
+  - https://societies.ai/knowledge/how-ai-persona-simulation-works
+  - https://www.thestar.com.my/tech/tech-news/2026/07/31/to-know-what-your-customers-think-just-ask-their-ai-twins
+- name:
+    en: Create the personas
+    pt: Criar as personas
+  text:
+    en: Each one receives characteristics and beliefs seen in the data, and is checked before use.
+    pt: Cada uma recebe características e crenças observadas nos dados, e é conferida antes do uso.
+  sources:
+  - https://societies.ai/knowledge/how-ai-persona-simulation-works
+- name:
+    en: Ask or simulate
+    pt: Perguntar ou simular
+  text:
+    en: The personas see a message, a concept or a scenario and give their answers and reasons.
+    pt: As personas veem uma mensagem, um conceito ou um cenário e dão suas respostas e motivos.
+  sources:
+  - https://societies.ai/knowledge/how-ai-persona-simulation-works
+- name:
+    en: Compare with real people
+    pt: Comparar com pessoas reais
+  text:
+    en: The simulation repeats an old survey without seeing the result, and the two are compared.
+    pt: A simulação repete uma pesquisa antiga sem ver o resultado, e as duas são comparadas.
+  sources:
+  - https://fortune.com/2026/06/17/aaru-cofounder-ned-koh-ai-startup-sales-pitch-do-not-trust-us/
+applications:
+- id: products
+  name:
+    en: Product research
+    pt: Pesquisa de produtos
+  ideas:
+  - name:
+      en: Concept filter
+      pt: Filtro de conceitos
+    text:
+      en: The company has ten product ideas, the personas help to choose the best two, and only those
+        go to the research with people.
+      pt: A empresa tem dez ideias de produto, as personas ajudam a escolher as duas melhores, e só essas
+        vão para a pesquisa com pessoas.
+    evidence:
+      text:
+        en: A real case reduced five concepts to two, with 1,498 simulated consumers.
+        pt: Um caso real reduziu cinco conceitos a dois, com 1.498 consumidores simulados.
+      sources:
+      - https://societies.ai/knowledge/how-ai-persona-simulation-works
+  - name:
+      en: Search for objections
+      pt: Busca de objeções
+    text:
+      en: An agent interviews personas with different profiles and groups the reasons not to buy.
+      pt: Um agente entrevista personas de perfis diferentes e agrupa os motivos para não comprar.
+    evidence: null
+  - name:
+      en: User interviews
+      pt: Entrevistas com usuários
+    text:
+      en: Explore problems and test concepts before talking to real users.
+      pt: Explorar problemas e testar conceitos antes de falar com usuários reais.
+    evidence:
+      text:
+        en: A platform already offers interviews with simulated participants, and says that real people
+          are still essential to validate.
+        pt: Uma plataforma já oferece entrevistas com participantes simulados, e diz que pessoas reais
+          continuam essenciais para validar.
+      sources:
+      - https://syntheticusers.com/
+- id: marketing
+  name:
+    en: Packaging, marketing and internet ads
+    pt: Embalagem, marketing e anúncios na internet
+  ideas:
+  - name:
+      en: Investment in packaging
+      pt: Investimento em embalagem
+    text:
+      en: Before paying for production, show versions of the packaging to the personas and take only the
+        best ones to real people.
+      pt: Antes de pagar a produção, mostrar versões da embalagem às personas e levar só as melhores para
+        pessoas reais.
+    evidence:
+      text:
+        en: A study compared the ratings of AI and people for 80 packages. The authors recommend the AI
+          for a first selection, not to replace people.
+        pt: Um estudo comparou as notas da IA e das pessoas para 80 embalagens. Os autores recomendam
+          a IA para uma primeira seleção, não para substituir pessoas.
+      sources:
+      - https://dl.acm.org/doi/full/10.1145/3844212.3844265
+  - name:
+      en: Investment in internet ads
+      pt: Investimento em anúncios na internet
+    text:
+      en: Estimate the clicks of each ad before spending, to decide which ones receive the budget.
+      pt: Estimar os cliques de cada anúncio antes de gastar, para decidir quais recebem a verba.
+    evidence:
+      text:
+        en: Compared with real Google Ads campaigns, the average error in the number of clicks was 27.9%
+          for a product already tested, but 461% for a new product.
+        pt: Em comparação com campanhas reais do Google Ads, o erro médio no número de cliques foi de
+          27,9% para um produto já testado, mas de 461% para um produto novo.
+      sources:
+      - https://arxiv.org/pdf/2612.27857
+  - name:
+      en: Choosing between two versions
+      pt: Escolha entre duas versões
+    text:
+      en: Predict which version of a page or image will bring more results, and test only the promising
+        ones with the public.
+      pt: Prever qual versão de uma página ou imagem trará mais resultado, e testar com o público só as
+        promissoras.
+    evidence:
+      text:
+        en: In 40 real tests of an online store, the simulation got the winning side right in 78% of them.
+          By chance it would be 50%.
+        pt: Em 40 testes reais de uma loja online, a simulação acertou o lado vencedor em 78% deles. Ao
+          acaso, seriam 50%.
+      sources:
+      - https://arxiv.org/pdf/2609.01038
+  - name:
+      en: Logos and marketing images
+      pt: Logotipo e imagens de marketing
+    text:
+      en: See the reaction to shapes, colors and symbols before launching the brand.
+      pt: Ver a reação a formas, cores e símbolos antes de lançar a marca.
+    evidence:
+      text:
+        en: Without adjustments, the AI reproduced at most 2 of 6 effects seen in people. It improved
+          when it received the results of earlier research.
+        pt: Sem ajustes, a IA reproduziu no máximo 2 de 6 efeitos vistos em pessoas. Ela melhorou ao receber
+          os resultados de pesquisas anteriores.
+      sources:
+      - https://arxiv.org/html/2609.25677v1
+  - name:
+      en: Messages and campaigns
+      pt: Mensagens e campanhas
+    text:
+      en: Test a narrative before publishing it.
+      pt: Testar uma narrativa antes de publicar.
+    evidence:
+      text:
+        en: One project asked 30 questions about six technology narratives and received 189,756 simulated
+          answers.
+        pt: Um projeto fez 30 perguntas sobre seis narrativas de tecnologia e recebeu 189.756 respostas
+          simuladas.
+      sources:
+      - https://societies.ai/knowledge/how-ai-persona-simulation-works
+- id: pharmacy
+  name:
+    en: Pharmacy
+    pt: Farmácia
+  ideas:
+  - name:
+      en: Clearer leaflets and instructions
+      pt: Bula e orientação mais claras
+    text:
+      en: Personas with different education levels read the text and point out what they did not understand.
+      pt: Personas com escolaridades diferentes leem o texto e apontam o que não entenderam.
+    evidence:
+      text:
+        en: A study on hospital discharge summaries recommends using the technique for screening, without
+          giving up the evaluation with people.
+        pt: Um estudo sobre resumos de alta hospitalar recomenda usar a técnica como triagem, sem dispensar
+          a avaliação com pessoas.
+      sources:
+      - https://www.jmir.org/2026/1/e89003
+  - name:
+      en: Giving up the treatment
+      pt: Abandono de tratamento
+    text:
+      en: Simulate why someone stops taking the medicine, such as cost, side effects or forgetting, and
+        test reminders.
+      pt: Simular por que alguém para de tomar o remédio, como custo, efeito colateral ou esquecimento,
+        e testar lembretes.
+    evidence:
+      text:
+        en: A pharmacy chain studied this subject with data from 400,000 people. The article does not
+          give the result.
+        pt: Uma rede de farmácias estudou esse tema com dados de 400.000 pessoas. A reportagem não diz
+          o resultado.
+      sources:
+      - https://www.thestar.com.my/tech/tech-news/2026/07/31/to-know-what-your-customers-think-just-ask-their-ai-twins
+  - name:
+      en: Counter service training
+      pt: Treino de atendimento no balcão
+    text:
+      en: The AI plays the customer, and the attendant practices.
+      pt: A IA faz o papel do cliente, e o atendente pratica.
+    evidence: null
+- id: health
+  name:
+    en: Medicine and public health
+    pt: Medicina e saúde pública
+  ideas:
+  - name:
+      en: Students learning to diagnose
+      pt: Estudantes aprendendo a fazer diagnóstico
+    text:
+      en: The student asks questions to a patient played by the AI, raises hypotheses for the diagnosis
+        and receives feedback on what was missing.
+      pt: O estudante faz perguntas a um paciente interpretado pela IA, levanta hipóteses de diagnóstico
+        e recebe um retorno sobre o que faltou.
+    evidence:
+      text:
+        en: 'With cases such as stroke and meningitis, 21 students were evaluated on a clinical reasoning
+          scale from 1 to 5. Those who received feedback went from 3.28 to 3.60. Those who only talked
+          to the patient did not improve: 3.21 to 3.02.'
+        pt: 'Com casos como AVC e meningite, 21 estudantes foram avaliados em uma escala de raciocínio
+          clínico de 1 a 5. Quem recebeu feedback foi de 3,28 para 3,60. Quem só conversou com o paciente
+          não melhorou: de 3,21 para 3,02.'
+      sources:
+      - https://pmc.ncbi.nlm.nih.gov/articles/PMC11605890
+  - name:
+      en: Vaccination campaign
+      pt: Campanha de vacinação
+    text:
+      en: Simulate how hesitancy changes with each message.
+      pt: Simular como a hesitação muda com cada mensagem.
+    evidence:
+      text:
+        en: In one study, the best simulation had an average error of 2.82% compared with the real hesitancy
+          rate, but two models were more than 20% away from it at the start.
+        pt: Em um estudo, a melhor simulação teve erro médio de 2,82% em relação à taxa real de hesitação,
+          mas dois modelos ficaram mais de 20% longe dela no início.
+      sources:
+      - https://arxiv.org/pdf/2503.09639
+- id: finance
+  name:
+    en: Finance and public opinion
+    pt: Finanças e opinião pública
+  ideas:
+  - name:
+      en: Investor surveys
+      pt: Pesquisas com investidores
+    text:
+      en: Repeat a large survey in less time.
+      pt: Repetir uma pesquisa grande em menos tempo.
+    evidence:
+      text:
+        en: A survey of 3,600 investors, which normally takes six months, was recreated in one day.
+        pt: Uma pesquisa com 3.600 investidores, que normalmente leva seis meses, foi recriada em um dia.
+      sources:
+      - https://www.ey.com/en_cv/insights/wealth-asset-management/how-ai-simulation-accelerates-growth-in-wealth-and-asset-management
+  - name:
+      en: Public opinion
+      pt: Opinião pública
+    text:
+      en: Estimate what a population thinks.
+      pt: Estimar o que uma população pensa.
+    evidence:
+      text:
+        en: A simulation measured the opinion about AI in 20 US states.
+        pt: Uma simulação mediu a opinião sobre IA em 20 estados dos EUA.
+      sources:
+      - https://www.ey.com/en_cv/insights/wealth-asset-management/how-ai-simulation-accelerates-growth-in-wealth-and-asset-management
+limits:
+- text:
+    en: 'It does not prove what people will really do: what someone says can be different from what they
+      do.'
+    pt: 'Não prova o que as pessoas vão fazer de verdade: o que alguém diz pode ser diferente do que faz.'
+  sources:
+  - https://societies.ai/knowledge/how-ai-persona-simulation-works
+- text:
+    en: Without varied data about an audience, it is not possible to simulate it.
+    pt: Sem dados variados sobre um público, não é possível simulá-lo.
+  sources:
+  - https://societies.ai/knowledge/how-ai-persona-simulation-works
+- text:
+    en: Research with real people is still essential to validate the results.
+    pt: A pesquisa com pessoas reais continua essencial para validar os resultados.
+  sources:
+  - https://syntheticusers.com/
+checked: '2027-01-01'
+care:
+- text:
+    en: 'The AI can be wrong where it matters most: in one test, it overestimated how much people understand
+      long texts.'
+    pt: 'A IA pode errar justamente no que importa: em um teste, ela superestimou o quanto as pessoas
+      entendem textos longos.'
+  sources:
+  - https://arxiv.org/pdf/2501.06964
+- text:
+    en: Do not use a persona to decide a diagnosis, a dose or a treatment, or to replace a clinical trial.
+    pt: Não use persona para decidir diagnóstico, dose ou tratamento, nem para substituir um ensaio clínico.
+  sources: []
+- text:
+    en: Do not use real patient data without authorization and anonymization.
+    pt: Não use dados reais de pacientes sem autorização e anonimização.
+  sources: []
+# Who signs each source, as written on its page. Without a year, the page is from a company and has no date.
+references:
+  https://societies.ai/knowledge/how-ai-persona-simulation-works: {authors: Artificial Societies}
+  https://syntheticusers.com/: {authors: Synthetic Users}
+  https://www.thestar.com.my/tech/tech-news/2026/07/31/to-know-what-your-customers-think-just-ask-their-ai-twins: {authors: Muppidi (The New York Times), year: 2026}
+  https://fortune.com/2026/06/17/aaru-cofounder-ned-koh-ai-startup-sales-pitch-do-not-trust-us/: {authors: Roytburg (Fortune), year: 2026}
+  https://www.ey.com/en_cv/insights/wealth-asset-management/how-ai-simulation-accelerates-growth-in-wealth-and-asset-management: {authors: "Babcic, Hamaloglu and Munshi (EY)", year: 2025}
+  https://arxiv.org/abs/2304.03442/: {authors: "Park, O'Brien, Cai, Morris, Liang and Bernstein", year: 2023}
+  https://arxiv.org/pdf/2501.06964: {authors: Ma et al., year: 2025}
+  https://dl.acm.org/doi/full/10.1145/3844212.3844265: {authors: Zhong et al., year: 2026}
+  https://arxiv.org/pdf/2612.27857: {authors: "Choi, Lee, Seo, Lee and Choi", year: 2026}
+  https://arxiv.org/pdf/2609.01038: {authors: "Benomar, Perelli, Łajewska and Mansour", year: 2026}
+  https://arxiv.org/html/2609.25677v1: {authors: Tsai and Lai, year: 2026}
+  https://www.jmir.org/2026/1/e89003: {authors: Ma et al., year: 2026, pdf: "https://www.jmir.org/2026/1/e89003/PDF"}
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC11605890: {authors: Brügge et al., year: 2024}
+  https://arxiv.org/pdf/2503.09639: {authors: Hou et al., year: 2025}

@@ -1,0 +1,42 @@
+id: argyle-2023
+title: 'Out of One, Many: Using Language Models to Simulate Human Samples'
+authors: Argyle, Busby, Fulda, Gubler, Rytting and Wingate
+year: 2023
+url: https://arxiv.org/abs/2209.06899
+status: peer-reviewed
+uses:
+- opinion
+country:
+- USA
+models: GPT-3
+result: worked
+finding:
+  en: With backstories of real survey participants, GPT-3 could emulate the response patterns of many
+    human subgroups.
+  pt: Com perfis de participantes reais de pesquisas, o GPT-3 conseguiu imitar padrões de resposta de
+    vários subgrupos.
+numbers: []
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: Thousands of participants of large US surveys
+  baseline:
+    answer: unknown
+  beyond_average:
+    answer: 'yes'
+    why: Compared human subgroups
+  variation:
+    answer: unknown
+  several_models:
+    answer: 'no'
+    why: GPT-3 only
+  new_data:
+    answer: unknown
+read: abstract
+also_read: []
+checked: '2027-01-01'
+version: 1
+note: null
+reviewed_by: null
+challenges: []

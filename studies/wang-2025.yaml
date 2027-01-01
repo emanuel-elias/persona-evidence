@@ -1,0 +1,54 @@
+id: wang-2025
+title: Large language models that replace human participants can harmfully misportray and flatten identity
+  groups
+authors: Wang, Morgenstern and Dickerson
+year: 2025
+url: https://arxiv.org/abs/2402.01908
+status: preprint
+uses:
+- groups
+country:
+- USA
+models: Llama-2-Chat 7B, Wizard Vicuna Uncensored 7B, GPT-3.5-Turbo, GPT-4
+result: failed
+finding:
+  en: The models misrepresented demographic groups and gave less diverse answers than people.
+  pt: Os modelos representaram mal os grupos demográficos e deram respostas menos diversas que as das
+    pessoas.
+numbers:
+- value: 3,200
+  en: participants in 16 demographic identities
+  pt: participantes de 16 identidades demográficas
+recommendation:
+  en: Be cautious when the identity of the participants matters. Supplementing people can be acceptable,
+    for example in pilot studies.
+  pt: Ter cautela quando a identidade dos participantes importa. Complementar pessoas pode ser aceitável,
+    por exemplo em estudos piloto.
+checks:
+  real_people:
+    answer: 'yes'
+    why: 3,200 participants in the USA
+  baseline:
+    answer: unknown
+  beyond_average:
+    answer: 'yes'
+    why: 16 demographic identities
+  variation:
+    answer: 'yes'
+    why: Less diverse than people on nearly all questions
+  several_models:
+    answer: 'yes'
+    why: Four models
+  new_data:
+    answer: unknown
+read: abstract and article
+also_read: []
+checked: '2027-01-01'
+version: 3
+note: null
+reviewed_by: null
+challenges:
+- theme: groups
+  text:
+    en: The techniques tested reduce the harm to identity groups, but do not remove it.
+    pt: As técnicas testadas reduzem o dano aos grupos de identidade, mas não o eliminam.

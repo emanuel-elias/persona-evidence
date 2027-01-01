@@ -1,0 +1,54 @@
+id: chidichimo-2026
+title: 'Artificial Societies Benchmark: A Validation Framework for Synthetic Research'
+authors: Chidichimo, Jung, Wallis and He
+year: 2026
+url: https://arxiv.org/abs/2609.30030
+status: preprint
+uses:
+- opinion
+- experiments
+country:
+- Several
+models: 9 LLMs
+result: partly
+finding:
+  en: Synthetic surveys can match the average answers and still misrepresent the differences between people.
+    Richer profiles improved some models and worsened others.
+  pt: Pesquisas sintéticas podem acertar as respostas médias e ainda representar mal as diferenças entre
+    pessoas. Perfis mais ricos melhoraram alguns modelos e pioraram outros.
+numbers:
+- value: '20'
+  en: human data sources, with 11 tests
+  pt: fontes de dados humanos, com 11 testes
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: Twenty human sources
+  baseline:
+    answer: 'yes'
+    why: Two statistical methods without AI
+  beyond_average:
+    answer: 'yes'
+    why: Eleven tests, including relations between traits
+  variation:
+    answer: 'yes'
+    why: Models compressed the response scales
+  several_models:
+    answer: 'yes'
+    why: Nine models
+  new_data:
+    answer: unknown
+read: abstract and article
+also_read: []
+checked: '2027-01-01'
+version: 2
+note:
+  en: The authors work at Artificial Societies, the company that gives the benchmark its name.
+  pt: Os autores trabalham na Artificial Societies, empresa que dá nome ao teste.
+reviewed_by: null
+challenges:
+- theme: validate
+  text:
+    en: Doing well in one domain does not show that the simulation is faithful in another.
+    pt: Ir bem em um domínio não mostra que a simulação é fiel em outro.

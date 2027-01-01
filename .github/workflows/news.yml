@@ -1,0 +1,18 @@
+# Every Monday, lists new papers and new versions. It changes nothing: a person decides.
+name: News
+on:
+  schedule: [{ cron: "17 11 * * 1" }]
+  workflow_dispatch:
+permissions: { contents: read }
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e .
+      - shell: bash
+        run: |
+          set -o pipefail
+          { pev update --list --days 8 --limit 50; echo; pev check; } | tee -a "$GITHUB_STEP_SUMMARY"

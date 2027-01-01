@@ -1,0 +1,27 @@
+- id: opinion
+  en: Estimate public opinion
+  pt: Estimar a opinião pública
+- id: market
+  en: Market research
+  pt: Pesquisa de mercado
+- id: experiments
+  en: Predict the result of experiments
+  pt: Prever o resultado de experimentos
+- id: individuals
+  en: Imitate one specific person
+  pt: Imitar uma pessoa específica
+- id: groups
+  en: Represent demographic groups
+  pt: Representar grupos demográficos
+- id: elections
+  en: Estimate votes
+  pt: Estimar votos
+- id: statistics
+  en: Do statistics with AI answers
+  pt: Fazer estatística com respostas de IA
+- id: work
+  en: Surveys with employees
+  pt: Pesquisas com funcionários
+- id: ux
+  en: Research with technology professionals
+  pt: Pesquisa com profissionais de tecnologia

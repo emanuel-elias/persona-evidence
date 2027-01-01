@@ -1,0 +1,67 @@
+id: aguiar-2027
+title: 'Simulating Brazilian Public Opinion with Large Language Models: Distributional Evaluation and
+  Prompt Engineering'
+authors: Aguiar, Moreira and de Oliveira
+year: 2027
+url: https://github.com/olucasaguiar/silicon-sampling-brazil
+status: peer-reviewed
+uses:
+- opinion
+country:
+- Brazil
+models: Sabiá-4, Sabiazinho-4, GPT-5-mini, LLaMA 3.2 3B
+result: partly
+finding:
+  en: Changing the prompt and adding examples brought one question close to the real survey. Without the
+    examples, the three questions stayed further away. Brazilian models had the best averages.
+  pt: Mudar o prompt e dar exemplos deixou uma pergunta próxima da pesquisa real. Sem os exemplos, as
+    três perguntas ficaram mais distantes. Os modelos brasileiros tiveram as melhores médias.
+numbers:
+- value: 0.525 → 0.121
+  en: distance from the real survey (JSD) in one question, before and after changing the prompt. It goes
+    from 0 to 1, and 0 means equal
+  pt: de distância da pesquisa real (JSD) em uma pergunta, antes e depois de mudar o prompt. Vai de 0
+    a 1, e 0 significa igual
+- value: '0.4404'
+  en: average distance (JSD) of Sabiazinho-4 in three questions, without examples
+  pt: de distância média (JSD) do Sabiazinho-4 em três perguntas, sem exemplos
+- value: '0.6785'
+  en: average distance (JSD) of GPT-5-mini, without examples
+  pt: de distância média (JSD) do GPT-5-mini, sem exemplos
+recommendation:
+  en: Repeat the evaluation with other subjects and over time, because only one survey was used.
+  pt: Repetir a avaliação com outros temas e ao longo do tempo, porque só uma pesquisa foi usada.
+checks:
+  real_people:
+    answer: 'yes'
+    why: CESOP/IPEC survey on democracy
+  baseline:
+    answer: 'yes'
+    why: Plain prompt
+  beyond_average:
+    answer: unknown
+  variation:
+    answer: 'yes'
+    why: Compared the distributions of the answers
+  several_models:
+    answer: 'yes'
+    why: Four models
+  new_data:
+    answer: unknown
+read: article in the repository
+also_read: []
+checked: '2027-01-01'
+version: null
+note:
+  en: Conference of February 2027. The authors warn that examples can steer the model towards the researcher's
+    expectations.
+  pt: Conferência de fevereiro de 2027. Os autores alertam que os exemplos podem levar o modelo às expectativas
+    do pesquisador.
+reviewed_by: null
+challenges:
+- theme: validate
+  text:
+    en: The evaluation used one survey on democracy. It needs to be repeated with other subjects and over
+      time.
+    pt: A avaliação usou uma pesquisa sobre democracia. Ela precisa ser repetida com outros temas e ao
+      longo do tempo.

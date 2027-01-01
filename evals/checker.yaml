@@ -1,0 +1,73 @@
+# Is the checker any good? Written from the records, and half of the statements are false.
+- study: bisbee-2024
+  statement: AI answers varied less than the answers of real people.
+  'true': true
+- study: bisbee-2024
+  statement: The same prompt gave stable results over time.
+  'true': false
+- study: morocho-2026
+  statement: Adding a persona brought no clear overall improvement.
+  'true': true
+- study: morocho-2026
+  statement: Underrepresented groups were the least distorted.
+  'true': false
+- study: park-2024
+  statement: Interviews and survey answers made the simulation more accurate.
+  'true': true
+- study: park-2024
+  statement: The simulation eliminated all distortions.
+  'true': false
+- study: peng-2025
+  statement: The correlation between each person and their persona was weak.
+  'true': true
+- study: peng-2025
+  statement: Personal data made the personas far more accurate than an empty persona.
+  'true': false
+- study: maier-2025
+  statement: Asking for text gave more realistic distributions than asking for a number.
+  'true': true
+- study: maier-2025
+  statement: The surveys were about elections.
+  'true': false
+- study: ashokkumar-2026
+  statement: The size of the effects was overestimated.
+  'true': true
+- study: ashokkumar-2026
+  statement: The size of the effects was underestimated.
+  'true': false
+- study: von-der-heyde-2025
+  statement: The model leaned towards some parties.
+  'true': true
+- study: von-der-heyde-2025
+  statement: The model predicted vote choice accurately.
+  'true': false
+- study: li-catch-2025
+  statement: Personas made only with census data were the closest to reality.
+  'true': true
+- study: li-catch-2025
+  statement: More content written by the AI moved the vote to the right.
+  'true': false
+- study: lukauskas-2026
+  statement: A statistical method without AI did as well as the best model.
+  'true': true
+- study: lukauskas-2026
+  statement: The models varied their answers more than people.
+  'true': false
+- study: aguiar-2027
+  statement: Changing the prompt reduced the distance in one question.
+  'true': true
+- study: aguiar-2027
+  statement: GPT-5-mini had a better average than Sabiazinho-4.
+  'true': false
+- study: tan-2026
+  statement: Intervals calculated only with AI answers almost never contained the true value.
+  'true': true
+- study: tan-2026
+  statement: The proposed method uses no real data.
+  'true': false
+- study: banawa-2026
+  statement: People gave a larger variety of labels than the AI.
+  'true': true
+- study: banawa-2026
+  statement: The simulated professionals used fewer UX terms than the real ones.
+  'true': false

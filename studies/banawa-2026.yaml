@@ -1,0 +1,57 @@
+id: banawa-2026
+title: 'Synthetic Users vs. Human Respondents: Same Conclusion, Less Variation'
+authors: Banawa (Nielsen Norman Group)
+year: 2026
+url: https://www.nngroup.com/articles/synthetic-users-vs-human-respondents/
+status: report
+uses:
+- ux
+country:
+- Several
+models: Synthetic Users platform
+result: partly
+finding:
+  en: Simulated and real professionals agreed on the most common term for their work, but the simulated
+    ones varied much less.
+  pt: Profissionais simulados e reais concordaram sobre o termo mais comum para o seu trabalho, mas os
+    simulados variaram muito menos.
+numbers:
+- value: 50+
+  en: different labels given by people, and about a dozen by the AI
+  pt: rótulos diferentes dados pelas pessoas, e cerca de uma dúzia pela IA
+- value: 84%
+  en: of the simulated professionals used UX terms, and about 70% of the real ones
+  pt: dos profissionais simulados usaram termos de UX, e cerca de 70% dos reais
+recommendation:
+  en: Use the simulation as a starting point, not as evidence. For unusual answers or differences between
+    groups, use people.
+  pt: Usar a simulação como ponto de partida, não como evidência. Para respostas incomuns ou diferenças
+    entre grupos, usar pessoas.
+checks:
+  real_people:
+    answer: 'yes'
+    why: 604 professionals
+  baseline:
+    answer: unknown
+  beyond_average:
+    answer: 'yes'
+    why: Compared professional roles
+  variation:
+    answer: 'yes'
+    why: Counted the different labels
+  several_models:
+    answer: 'no'
+    why: One platform
+  new_data:
+    answer: unknown
+read: article
+also_read: []
+checked: '2027-01-01'
+version: null
+note: null
+reviewed_by: null
+challenges:
+- theme: responsible
+  text:
+    en: Research with simulated users is not user research, because no real user is studied.
+    pt: Pesquisa com usuários simulados não é pesquisa com usuários, porque nenhum usuário real é estudado.

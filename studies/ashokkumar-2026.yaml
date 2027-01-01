@@ -1,0 +1,54 @@
+id: ashokkumar-2026
+title: Large Language Models Can Predict the Results of Social Science Experiments
+authors: Ashokkumar, Hewitt, Ghezae and Willer
+year: 2026
+url: https://doi.org/10.1038/s41586-026-10742-x
+status: peer-reviewed
+uses:
+- experiments
+country:
+- USA
+models: GPT-4 and open-weight models
+result: worked
+finding:
+  en: The predictions had a strong correlation with the real effects, with accuracy similar to that of
+    pooled human forecasts, also in studies not yet published. The size of the effects was overestimated.
+  pt: As previsões tiveram correlação forte com os efeitos reais, com precisão parecida com a de previsões
+    combinadas de pessoas, também em estudos ainda não publicados. O tamanho dos efeitos foi superestimado.
+numbers:
+- value: '70'
+  en: preregistered experiments, with 469 effects
+  pt: experimentos pré-registrados, com 469 efeitos
+- value: 119,330
+  en: participants
+  pt: participantes
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: 119,330 participants
+  baseline:
+    answer: 'yes'
+    why: Pooled human forecasts
+  beyond_average:
+    answer: unknown
+  variation:
+    answer: unknown
+  several_models:
+    answer: 'yes'
+    why: GPT-4 and open-weight models
+  new_data:
+    answer: 'yes'
+    why: Studies not public when the model was trained
+read: abstract
+also_read:
+- https://www.gsb.stanford.edu/faculty-research/publications/large-language-models-can-predict-results-social-science-experiments
+checked: '2027-01-01'
+version: null
+note: null
+reviewed_by: null
+challenges:
+- theme: responsible
+  text:
+    en: The same ability brings risks of bias and misuse.
+    pt: A mesma capacidade traz riscos de viés e mau uso.

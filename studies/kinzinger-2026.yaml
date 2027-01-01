@@ -1,0 +1,56 @@
+id: kinzinger-2026
+title: 'Synthetic Personalities: How Well Can LLMs Mimic Individual Respondents Using Socio-Economic Microdata?'
+authors: Kinzinger and Hartmann
+year: 2026
+url: https://arxiv.org/abs/2606.04592
+status: preprint
+uses:
+- individuals
+country:
+- Germany
+models: Qwen3-30B-A3B, Gemma-4-26B-A4B, Ministral-3-14B
+result: partly
+finding:
+  en: The more information about the person, the better the persona, with smaller gains at the end.
+  pt: Quanto mais informação sobre a pessoa, melhor a persona, com ganhos menores no fim.
+numbers:
+- value: 78.8%
+  en: right answers in the best setup
+  pt: de acerto na melhor configuração
+- value: '0.590'
+  en: correlation in the best setup. 0 means no relation and 1 means a perfect one
+  pt: de correlação na melhor configuração. 0 significa nenhuma relação e 1, relação perfeita
+- value: 65% to 66%
+  en: right answers without any persona content (Qwen 3)
+  pt: de acerto sem nenhum conteúdo de persona (Qwen 3)
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: 500 people of the German Socio-Economic Panel
+  baseline:
+    answer: 'yes'
+    why: Empty persona, and basic demographic data
+  beyond_average:
+    answer: 'yes'
+    why: Compared person by person
+  variation:
+    answer: unknown
+  several_models:
+    answer: 'yes'
+    why: Three models
+  new_data:
+    answer: unknown
+read: abstract and article
+also_read: []
+checked: '2027-01-01'
+version: 1
+note: null
+reviewed_by: null
+challenges:
+- theme: personas
+  text:
+    en: The amount of questions per person, the choice of model and a few construction decisions limit
+      the personas.
+    pt: A quantidade de perguntas por pessoa, a escolha do modelo e algumas decisões de construção limitam
+      as personas.

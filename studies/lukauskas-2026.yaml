@@ -1,0 +1,62 @@
+id: lukauskas-2026
+title: 'Plausible but Not Valid: A Psychometric Audit of LLMs as Synthetic Survey Respondents'
+authors: Lukauskas and Šarkauskaitė
+year: 2026
+url: https://arxiv.org/abs/2608.14606
+status: preprint
+uses:
+- work
+- statistics
+country:
+- Lithuania
+models: 37 LLMs
+result: failed
+finding:
+  en: The models got the direction of the relations between answers right, but statistical methods without
+    AI did as well or better.
+  pt: Os modelos acertaram a direção das relações entre respostas, mas métodos estatísticos sem IA foram
+    iguais ou melhores.
+numbers:
+- value: '0.81'
+  en: similarity score (PSS) of the best model. The closer to the real answers, the higher
+  pt: no índice de semelhança (PSS) do melhor modelo. Quanto mais perto das respostas reais, maior
+- value: '0.82'
+  en: PSS of a statistical method without AI
+  pt: no PSS de um método estatístico sem IA
+- value: '0.89'
+  en: PSS of the real answers of the same people
+  pt: no PSS das respostas reais das mesmas pessoas
+- value: 0.79 vs 1.19
+  en: standard deviation of the answers of each respondent, in models and in people
+  pt: de desvio padrão das respostas de cada participante, nos modelos e nas pessoas
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: 263 employees, 68 items
+  baseline:
+    answer: 'yes'
+    why: Five statistical methods
+  beyond_average:
+    answer: 'yes'
+    why: Relations between answers and prediction on new people
+  variation:
+    answer: 'yes'
+    why: 0.79 in models and 1.19 in people
+  several_models:
+    answer: 'yes'
+    why: 37 models
+  new_data:
+    answer: unknown
+read: abstract and article
+also_read: []
+checked: '2027-01-01'
+version: 2
+note: null
+reviewed_by: null
+challenges:
+- theme: statistics
+  text:
+    en: The models found significant effects on 4 of 7 paths where people had none.
+    pt: Os modelos encontraram efeitos significativos em 4 de 7 caminhos em que as pessoas não tinham
+      nenhum.

@@ -1,0 +1,55 @@
+id: tan-2026
+title: Valid Inference with Synthetic Data via Task Exchangeability
+authors: Tan and Zrnic
+year: 2026
+url: https://arxiv.org/abs/2606.13629
+status: preprint
+uses:
+- statistics
+country:
+- USA
+models: GPT-3.5 (survey example)
+result: partly
+finding:
+  en: Intervals calculated only with AI answers almost never contained the true value. The method proposed
+    by the authors, which also uses real data from earlier tasks, did.
+  pt: Intervalos calculados só com respostas de IA quase nunca continham o valor verdadeiro. O método
+    proposto pelos autores, que também usa dados reais de tarefas anteriores, continha.
+numbers:
+- value: 3%
+  en: of the cases covered with AI answers only
+  pt: dos casos cobertos só com respostas de IA
+- value: 97%
+  en: covered with the proposed method
+  pt: cobertos com o método proposto
+- value: 85%
+  en: was the target
+  pt: era a meta
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: ANES 2016 and 2020
+  baseline:
+    answer: 'yes'
+    why: Intervals with and without correction
+  beyond_average:
+    answer: unknown
+  variation:
+    answer: unknown
+  several_models:
+    answer: 'no'
+    why: The survey example uses GPT-3.5 answers
+  new_data:
+    answer: unknown
+read: abstract and article
+also_read: []
+checked: '2027-01-01'
+version: null
+note: null
+reviewed_by: null
+challenges:
+- theme: statistics
+  text:
+    en: Valid intervals need real data from earlier tasks that are comparable to the current one.
+    pt: Intervalos válidos precisam de dados reais de tarefas anteriores comparáveis à atual.

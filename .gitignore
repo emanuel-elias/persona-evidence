@@ -1,0 +1,17 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+*-venv/
+.venv/
+.env
+site/
+docs/_build/
+results/*
+!results/.gitkeep
+inbox/*
+!inbox/.gitkeep
+docs/studies.md
+docs/pt/studies.md
+docs/concept.md
+docs/pt/concept.md

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Persona Evidence</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3f6fb,#0e1628);--card:light-dark(#fff,#18233b);--ink:light-dark(#12203f,#eef3ff);--soft:light-dark(#50607f,#aab8d6);--line:light-dark(#d5ddeb,#30405f);--link:light-dark(#1446a0,#9cc3ff);--blue:#1446a0;--sun:#ffd23f;
+--good:#8ee0b0;--mid:#ffd97a;--bad:#ffaa98;--dark:#12203f}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 ui-rounded,"Nunito","Quicksand",system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--sun);outline-offset:2px}a{color:var(--link)}[hidden]{display:none!important}
+.in{max-width:1060px;margin:auto;padding-left:22px;padding-right:22px}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--sun);color:var(--dark);padding:10px 16px;z-index:9;border-radius:10px}
+#bar{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:3}#bar .in{display:flex;align-items:center;gap:6px 26px;min-height:64px}
+#bar .in{max-width:1240px}@media(max-width:1130px){#bar .in{flex-wrap:wrap;padding-top:8px}#logo{flex:1}#bar #nav{order:3;flex:1 0 100%;padding-bottom:8px}}
+#logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none;flex:none}#logo svg{width:52px;padding:3px;border-radius:9px;background:light-dark(transparent,#cfdffb)}
+#nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}#nav a{flex:none;padding:9px 12px;border-radius:20px;font-weight:700;text-decoration:none;font-size:16px;color:var(--soft)}#nav a:hover{color:var(--link)}#nav a[aria-current]{background:light-dark(#e3ecfc,#24385f);color:var(--link)}
+#lang{flex:none;background:none;border:1px solid var(--line);height:42px;padding:0 15px;border-radius:21px;font-weight:700;font-size:15px}
+#main{outline:0;min-height:60vh}#hero{background:var(--blue);color:#fff;padding:64px 0 54px;text-align:center}#hero .in{max-width:860px}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.14;margin:44px 0 12px;text-wrap:balance}#hero h1{margin:0 0 12px}#hero p{margin:0 auto 28px;color:#dbe7ff;font-size:18px;max-width:56ch}
+#ask{display:flex;background:#fff;border-radius:34px;padding:7px;box-shadow:0 10px 34px #0006}#ask input{flex:1;border:0;background:none;color:var(--dark);padding:0 22px;height:54px;font-size:18px;outline:0}#ask:focus-within{outline:3px solid var(--sun);outline-offset:3px}#ask input::placeholder{color:#5c6b88}
+.chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:18px}.chips button{border:1px solid #ffffff75;background:none;color:#fff;border-radius:20px;min-height:42px;padding:6px 16px;font-size:16px}.chips button:hover{background:#ffffff22}
+h2{font-size:clamp(23px,3vw,29px);line-height:1.2;margin:48px 0 8px;text-wrap:balance}.lead{margin:0 0 18px;max-width:68ch;color:var(--soft)}
+.more{display:inline-block;font-weight:700;padding:10px 0}
+#short{display:grid;grid-template-columns:1.15fr 1fr;gap:20px 44px;align-items:center}#short p{margin:0 0 6px;max-width:58ch;font-size:18px}
+#mini{list-style:none;margin:44px 0 0;padding:0;counter-reset:n}#mini li{counter-increment:n;display:flex;align-items:center;gap:14px;font-weight:700;padding:8px 0}#mini li::before{content:counter(n);width:36px;height:36px;border-radius:50%;background:var(--sun);color:var(--dark);display:grid;place-content:center;flex:none;font-weight:800}
+#mini li+li{position:relative}#mini li+li::after{content:"";position:absolute;left:17px;top:-9px;height:16px;border-left:2px dashed var(--line)}
+#finds{list-style:none;margin:14px 0 0;padding:0;background:var(--card);border-radius:20px;overflow:hidden}#finds li+li{border-top:1px solid var(--line)}#finds a{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:15px 22px;text-decoration:none;color:var(--ink);font-weight:700;line-height:1.35}#finds a:hover{background:light-dark(#edf3fe,#1f2f50)}#finds small{color:var(--soft);font-weight:400;font-size:15px;white-space:nowrap}
+.apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}.apps article,#kinds article{background:var(--card);border-radius:18px;padding:18px 20px}.apps h3,#kinds h3{margin:0 0 4px;font-size:19px}.apps p,#kinds p{margin:0 0 8px}
+.apps article{display:flex;flex-direction:column}.proof{margin-top:auto;border-top:1px solid var(--line);padding-top:12px}.proof p{margin:7px 0 6px;font-size:16px}.pill.idea{background:#cfdffb}.area{font-size:21px;margin:28px 0 10px;scroll-margin-top:80px}#care{margin-top:28px;border-left:6px solid var(--sun)}#care h3{margin:10px 0 2px;font-size:20px}#care .facts li{grid-template-columns:1fr}
+.ref{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:15px;color:var(--soft)}#what p{font-size:19px;max-width:66ch;margin:0 0 4px}#what .ref{margin-bottom:16px}#kinds{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+#steps{list-style:none;counter-reset:s;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}#steps li{counter-increment:s;border-top:4px solid var(--sun);padding-top:12px}#steps li::before{content:counter(s);font-weight:800;font-size:25px}#steps b{display:block;font-size:18px;line-height:1.3;margin:2px 0 4px}#steps p{margin:0 0 6px;font-size:16px}
+#limits{padding:10px 24px}#limits li{grid-template-columns:1fr}
+#open{position:fixed;right:20px;bottom:20px;z-index:4;display:flex;align-items:center;gap:10px;border:0;border-radius:30px;min-height:58px;padding:0 24px;background:var(--sun);color:var(--dark);font-weight:800;box-shadow:0 6px 22px #0005}#open svg{width:24px}
+#chat{position:fixed;right:20px;bottom:20px;z-index:5;width:min(500px,calc(100vw - 40px));height:min(720px,calc(100dvh - 40px));background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:0 14px 50px #0007;display:flex;flex-direction:column;overflow:hidden;animation:up .22s ease-out}@keyframes up{from{transform:translateY(18px);opacity:0}}
+#top{background:var(--blue);color:#fff;display:flex;align-items:center;gap:8px;padding:9px 10px 9px 20px}#top b{flex:1;font-size:18px}#top button{background:none;border:0;color:#fff;min-height:44px;min-width:44px;border-radius:22px}#top button:hover{background:#ffffff22}#close{font-size:28px;line-height:1}#clear{font-size:15px;padding:0 10px}
+#log{flex:1;overflow:auto;padding:16px}#chat form{display:flex;gap:8px;padding:10px 12px 4px;border-top:1px solid var(--line)}#chat form input{flex:1;height:48px;border:1px solid var(--line);border-radius:24px;background:var(--bg);padding:0 18px}#chat .go{min-height:48px;padding:0 20px}#engine{padding:6px 16px 12px}#aiGuide{font-size:14px;display:inline-block;padding:4px 0}#aiGuide[hidden]{display:none}#askText{font-size:14px;line-height:1.35;color:var(--soft);margin:0}#start{border:2px solid var(--sun);background:none;border-radius:20px;min-height:40px;padding:4px 16px;font-weight:800;margin:2px 0 7px}#start:hover{background:#ffd23f33}#load{width:100%;height:10px;accent-color:var(--blue)}
+.it blockquote{margin:6px 0 4px;padding:6px 0 6px 13px;border-left:4px solid var(--sun);font-style:italic;font-size:16px;line-height:1.45}.it .cap{font-size:13.5px;color:var(--soft);margin:0}.it .art{font-weight:700;font-size:15.5px;line-height:1.35}.it .from{margin:3px 0 14px;font-size:15.5px;line-height:1.35}.it .art:last-child{margin-bottom:2px}
+#log .chips{justify-content:flex-start;margin:6px 0 0}#log .chips button{border-color:var(--line);color:var(--link);font-weight:700;text-align:left}
+.pill{display:inline-block;border-radius:14px;padding:3px 13px;font-size:15px;font-weight:800;color:var(--dark);white-space:nowrap}
+.worked{background:var(--good)}.partly{background:var(--mid)}.failed{background:var(--bad)}
+#uses{list-style:none;padding:0;margin:0;background:var(--card);border-radius:20px;overflow:hidden}
+#uses li{display:grid;grid-template-columns:1fr auto auto;gap:4px 18px;align-items:center;padding:16px 22px}#uses li+li{border-top:1px solid var(--line)}
+#uses b{display:block;font-size:18px;line-height:1.3}#uses small{font-size:15.5px;color:var(--soft);display:block}
+.text{border:0;background:none;color:var(--link);font-weight:700;text-decoration:underline;min-height:44px;padding:0 4px;white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}.tools label{display:grid;font-size:14px;color:var(--soft);flex:1 1 190px}.tools select,.tools input{height:46px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:0 13px;font-size:16px;color:var(--ink);width:100%}
+#count{margin:0 0 10px;color:var(--soft)}
+details.study{background:var(--card);border-radius:18px;margin-bottom:10px}
+.study summary{list-style:none;cursor:pointer;padding:16px 50px 16px 22px;position:relative}.study summary::-webkit-details-marker{display:none}
+.study summary::after{content:"";position:absolute;right:24px;top:25px;width:10px;height:10px;border:solid var(--link);border-width:0 3px 3px 0;transform:rotate(45deg)}.study[open] summary::after{transform:rotate(-135deg);top:30px}
+.study .find{display:block;font-weight:700;font-size:18px;line-height:1.38;margin:8px 0 4px}.meta{color:var(--soft);font-size:15px}
+.body{padding:2px 22px 20px}.nums{display:flex;flex-wrap:wrap;gap:12px 30px;margin:0 0 16px}.nums div{flex:0 1 210px}.nums b{display:block;font-size:25px;line-height:1.2}.nums span{font-size:15px;color:var(--soft);display:block;line-height:1.4}
+.use{border-radius:14px;background:light-dark(#e9f0fd,#22345a);padding:12px 16px;margin:0 0 16px}.use b{display:block}
+.checks{list-style:none;padding:0;margin:6px 0 14px}.checks li{display:grid;grid-template-columns:24px 1fr;gap:8px;padding:5px 0;line-height:1.4}.checks i{font-style:normal;font-weight:800}.checks small{display:block;color:var(--soft);font-size:15px}.un{color:var(--soft)}
+.note{font-size:15px;color:var(--soft)}.body p{margin:0 0 10px;overflow-wrap:anywhere}
+.panel{background:var(--card);border-radius:20px;padding:8px 24px 18px}.panel li{margin:7px 0}
+.ins{background:var(--card);border-radius:20px;padding:20px 24px 18px;margin-bottom:12px;display:grid;grid-template-columns:46px 1fr;gap:0 16px}
+.ins>b{width:46px;height:46px;border-radius:50%;background:var(--sun);color:var(--dark);display:grid;place-content:center;font-size:21px}
+.ins h3{font-size:22px;line-height:1.25;margin:7px 0 6px;text-wrap:balance}.ins p{margin:0 0 12px;max-width:70ch}.ins .use{padding:10px 14px}
+.src{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:15px;color:var(--soft);margin-top:6px}.src button{border:1px solid var(--line);background:none;border-radius:16px;min-height:34px;padding:2px 12px;color:var(--link);font-weight:700}
+#boards label{max-width:320px}.go{border:0;border-radius:27px;background:var(--sun);color:var(--dark);font-weight:800;padding:0 28px;min-height:54px}.go:disabled{opacity:.6}
+.me{margin:12px 0 12px auto;width:fit-content;max-width:85%;background:var(--blue);color:#fff;border-radius:18px 18px 4px 18px;padding:9px 15px;overflow-wrap:anywhere}
+.it{max-width:92%;border-radius:4px 18px 18px 18px;background:light-dark(#e9f0fd,#22345a);padding:12px 16px;margin-bottom:6px}.it p{margin:0 0 4px}.it .src{margin-bottom:10px}.it .src:last-child{margin-bottom:2px}.it .src button{background:var(--card)}
+.facts{list-style:none;margin:0;padding:0}.facts li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:start;padding:9px 0;border-top:1px solid var(--line)}.facts li:first-child{border:0}.facts i{font-style:normal;font-weight:800}
+.facts button{border:1px solid var(--line);background:none;border-radius:16px;min-height:32px;padding:2px 12px;color:var(--link);font-weight:700;font-size:15px}.ins h4{margin:10px 0 2px;padding:5px 12px;border-radius:10px;background:light-dark(#fff3cf,#4a3f1b);width:fit-content;font-size:16px}
+#challenges{display:grid;grid-template-columns:1fr 1fr;gap:12px}#challenges article{background:var(--card);border-radius:20px;padding:18px 22px}#challenges h3{margin:0 0 6px;font-size:20px;line-height:1.25}#challenges .facts li{grid-template-columns:1fr;justify-items:start}
+.tally{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}.pill.zero{display:none}
+footer{color:var(--soft);font-size:15px;padding-top:36px;padding-bottom:100px}
+@media(max-width:720px){.ins{grid-template-columns:1fr;padding:18px}#short,#kinds,#steps{grid-template-columns:1fr}#mini{margin-top:0}#bar .in{flex-wrap:wrap;padding-top:8px}#logo{flex:1}#nav a{padding:9px 10px;font-size:15px}#nav{order:3;gap:0;flex:1 0 100%;padding-bottom:8px}#hero{padding:40px 0}#ask .go{padding:0 20px}#ask input{padding:0 14px;font-size:17px}#finds small{display:none}#chat{inset:0;width:auto;height:auto;border-radius:0;border:0}.view{padding-bottom:40px}#challenges{grid-template-columns:1fr}.facts li{grid-template-columns:1fr}.facts li button{justify-self:start}.tally{justify-content:flex-start}#uses li{grid-template-columns:1fr;justify-items:start}#uses li,.study summary{padding-left:18px}.body{padding-left:18px;padding-right:18px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip"></a>
+<div id="bar"><div class="in"><a id="logo" href="#inicio"><svg viewBox="0 0 200 150" aria-hidden="true">
+<g stroke="#12203f" stroke-width="5" stroke-linejoin="round"><path d="M22 34h62v92H22z" fill="#ffd23f"/><path d="M50 22h62v104H50z" fill="#fff"/></g>
+<path d="M64 44h34M64 58h34M64 72h20" stroke="#1446a0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="130" cy="84" r="36" fill="#bfe0ff" stroke="#12203f" stroke-width="7"/><path d="m156 110 24 26" stroke="#12203f" stroke-width="12" stroke-linecap="round"/>
+<g fill="#12203f"><ellipse cx="120" cy="80" rx="4" ry="6"/><ellipse cx="141" cy="80" rx="4" ry="6"/></g><path d="M120 95q10 8 20 0" stroke="#12203f" stroke-width="4.5" stroke-linecap="round" fill="none"/></svg><span>Persona Evidence</span></a><nav id="nav"></nav><button id="lang" type="button"></button></div></div>
+<main id="main" tabindex="-1">
+<section class="view" id="v-inicio">
+ <div id="hero"><div class="in"><h1 data-t="title"></h1><p id="intro"></p>
+  <form id="ask"><input id="hq" maxlength="500" required autocomplete="off"><button class="go" data-t="send"></button></form><div class="chips"></div></div></div>
+ <div class="in"><div id="short"><div><h2 data-t="shortTitle"></h2><p id="shortText"></p><a class="more" href="#sobre" data-t="shortMore"></a></div><ol id="mini"></ol></div>
+  <h2 data-t="findTitle"></h2><ul id="finds"></ul>
+  <h2 data-t="appTitle"></h2><p class="lead" data-t="appText"></p><div class="apps" id="apps-home"></div><a class="more" href="#aplicacoes" data-t="appMore"></a></div>
+</section>
+<section class="view in" id="v-sobre" hidden><h1 data-t="aboutTitle"></h1><p class="lead" id="aboutText"></p>
+ <h2 id="p-concept" data-t="conTitle"></h2><div id="what"></div>
+ <h2 data-t="kindTitle"></h2><div id="kinds"></div><h2 id="p-steps" data-t="stepTitle"></h2><ol id="steps"></ol>
+ <h2 id="p-limits" data-t="limTitle"></h2><ul class="panel facts" id="limits"></ul>
+ <h2 data-t="howTitle"></h2><div class="panel"><ul id="how"></ul></div></section>
+<section class="view in" id="v-sintese" hidden><h1 data-t="insTitle"></h1><p class="lead" data-t="insText"></p>
+ <div class="tools" id="boards"><label><span data-t="by"></span><select id="board"></select></label></div><div id="insights"></div><p class="note" id="made"></p></section>
+<section class="view in" id="v-estudos" hidden><h1 data-t="studiesTitle"></h1><p class="lead" data-t="studiesText"></p>
+ <div class="tools"><label><span data-t="use"></span><select id="use"></select></label><label><span data-t="result"></span><select id="result"></select></label><label><span data-t="country"></span><select id="country"></select></label><label><span data-t="search"></span><input id="search" type="search"></label></div>
+ <p id="count" role="status"></p><div id="list"></div><h2 data-t="usesTitle"></h2><p class="lead" data-t="usesText"></p><ul id="uses"></ul></section>
+<section class="view in" id="v-aplicacoes" hidden><h1 data-t="appTitle"></h1><p class="lead" data-t="appText"></p><div id="areas"></div><div class="panel" id="care"><h3 data-t="careTitle"></h3><ul class="facts"></ul></div></section>
+<section class="view in" id="v-desafios" hidden><h1 data-t="chTitle"></h1><p class="lead" data-t="chText"></p><div id="challenges"></div></section>
+</main>
+<footer class="in" id="foot"></footer>
+<button id="open" type="button" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9l-6 5v-5H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="currentColor"/></svg><span data-t="chatOpen"></span></button>
+<aside id="chat" role="dialog" aria-labelledby="chatTitle" hidden><div id="top"><b id="chatTitle" data-t="askTitle"></b><button id="clear" type="button" data-t="clear"></button><button id="close" type="button">×</button></div>
+ <div id="log" role="log" aria-live="polite"></div>
+ <form id="form"><input id="q" maxlength="500" required autocomplete="off"><button class="go" id="send" data-t="send"></button></form><div id="engine"><button id="start" type="button"></button><progress id="load" max="1" hidden></progress><p id="askText"></p><a id="aiGuide" hidden></a></div></aside>
+<script>
+{
+const D=/*DATA*/null,$=i=>document.getElementById(i),el=(t,x="",c="")=>{const e=document.createElement(t);e.textContent=x;if(c)e.className=c;return e};
+const T={en:{skip:"Skip to content",send:"Ask",chatOpen:"Ask a question",close:"Close the conversation",clear:"Clear",hello:"Ask about simulating people with AI, its uses or the studies. Each answer shows an excerpt and the link to the article.",
+shortTitle:"What is a synthetic persona?",shortMore:"Understand how it works",findTitle:"What the studies found",many:n=>`${n} studies`,appTitle:"Practical uses of personas",tested:"With a real example",idea:"Idea",careTitle:"Care in health",appText:"Ideas of projects. The ones with a real example show the case or study and its source.",appMore:"See all the uses",
+conTitle:"What a synthetic persona is",kindTitle:"Three kinds of persona",stepTitle:"How it works",limTitle:"What it does not do",ref:"Source:",
+title:"A platform to analyze research on the simulation of people and personas with AI",intro:n=>`${n} scientific and technical studies, with the source of every statement.`,aboutTitle:"About",nav:["Home","About","Synthesis","Studies","Practical uses of personas","Challenges"],
+insTitle:"Synthesis of the studies",insText:"Each sentence comes from one study. Press the name to see its record and open the original.",by:"Synthesis by",fore:"Source:",disagree:"Studies with a different result",caution:"Attention:",
+made:b=>`Synthesis written by ${b.model} on ${day(b.created)}. `+(b.checker?`Each source was checked by ${b.checker}. ${b.insights.length} of ${b.proposed} proposals were kept.`:"Code checked the sources and the numbers. No second model or person has reviewed them yet."),
+askTitle:"Talk to the studies",askOn:m=>`Answered by ${m}, only from the articles of this project. It can make mistakes: open the source.`,aiGuide:"How to use",askOff:"Answers are better with the AI on: it understands the question and brings the studies together in one answer. Without it, the page only searches. The first time downloads more than 1 GB, and your questions stay on this computer.",start:"Turn on the AI in this browser",preparing:"Preparing the AI…",nogpu:"This browser cannot run the AI (it needs WebGPU). The search keeps working. Try an updated Chrome or Edge on a computer.",noload:"The AI could not be loaded. The search keeps working. Check the connection and the free memory, and try again.",excerpt:"Original excerpt from the abstract:",noart:"Idea of this project, with no article.",noanswer:"The AI found no answer in the articles. This is the closest:",hint:"Write your question",thinking:"Reading the studies…",empty:"The studies here do not answer this.",cut:n=>n===1?"1 sentence was removed because it had no valid source.":`${n} sentences were removed because they had no valid source.`,offline:"The model did not answer. Is Ollama running? Meanwhile, this is what the articles say:",broken:"The model gave an unusable reply. This is what the articles say:",found:"What the articles say:",
+chOne:"Challenge",chTitle:"Future challenges",chText:"What the studies themselves say is still to be solved.",
+ex:["What is a synthetic persona?","How to use it in ads and packaging?","Does it work with Brazilian data?","What are the future challenges?"],
+usesTitle:"Results by use",usesText:"How many studies worked, worked in part or did not work, for each use.",
+see:n=>n===1?"See 1 study":`See ${n} studies`,
+studiesTitle:"The studies",studiesText:"Open a study to see its numbers, the challenges it points out, and what it checked.",use:"Use",result:"Result",country:"Country",search:"Search",all:"All",
+res:{worked:"✓ Worked",partly:"! In part",failed:"✗ Did not work"},count:n=>n===1?"1 study":`${n} studies`,none:"No study matches. Clear a filter.",lesson:"The authors recommend",checks:"What the study checked",
+ck:{real_people:"Compared with real people",baseline:"Compared with a simpler alternative",beyond_average:"Looked beyond the average",variation:"Checked the variety of answers",several_models:"Tested more than one model",new_data:"Used data the AI could not know"},unknown:"not found in the part that was read",
+status:{"peer-reviewed":"peer-reviewed",preprint:"preprint, not yet reviewed","working-paper":"working paper",report:"company report"},open:"Open the original study",read:(r,d,b)=>`Read: ${r}, on ${d}. ${b?`Reviewed by ${b}.`:"Not yet reviewed by a person."}`,
+howTitle:"About the information",how:["The explanation comes from the pages listed beside each text. The numbers of the examples were not verified by this project.","The records were written by an AI from the original studies. Each one says what was read: the abstract, the article, or both.","Worked, in part or did not work: a classification made by the AI from the results reported by the authors.","No person has reviewed the records yet. Open the original before citing.","The articles were selected. This project is not a systematic literature review."],foot:d=>`Last update: ${d}.`},
+pt:{skip:"Pular para o conteúdo",send:"Perguntar",chatOpen:"Conversar",close:"Fechar a conversa",clear:"Limpar",hello:"Pergunte sobre a simulação de pessoas com IA, os usos ou os estudos. Cada resposta mostra um trecho e o link do artigo.",
+shortTitle:"O que é uma persona sintética?",shortMore:"Entenda como funciona",findTitle:"O que os estudos encontraram",many:n=>`${n} estudos`,appTitle:"Aplicações práticas de personas",tested:"Com exemplo real",idea:"Ideia",careTitle:"Cuidados na saúde",appText:"Ideias de projetos. As que têm exemplo real mostram o caso ou estudo e a fonte.",appMore:"Ver todos os usos",
+conTitle:"O que é uma persona sintética",kindTitle:"Três tipos de persona",stepTitle:"Como funciona",limTitle:"O que ela não faz",ref:"Fonte:",
+title:"Plataforma de análise de pesquisas sobre simulação de pessoas e personas com IA",intro:n=>`${n} estudos científicos e técnicos, com a fonte de cada afirmação.`,aboutTitle:"Sobre",nav:["Início","Sobre","Síntese","Estudos","Aplicações práticas de personas","Desafios"],
+insTitle:"Síntese dos estudos",insText:"Cada frase vem de um estudo. Clique no nome para ver a ficha e abrir o original.",by:"Síntese de",fore:"Fonte:",disagree:"Estudos com resultado diferente",caution:"Atenção:",
+made:b=>`Síntese escrita por ${b.model} em ${day(b.created)}. `+(b.checker?`Cada fonte foi conferida por ${b.checker}. ${b.insights.length} de ${b.proposed} propostas foram mantidas.`:"O código conferiu as fontes e os números. Nenhum segundo modelo ou pessoa revisou ainda."),
+askTitle:"Converse com os estudos",askOn:m=>`Respondido pelo ${m}, só com os artigos deste projeto. Ele pode errar: abra a fonte.`,aiGuide:"Como usar",askOff:"As respostas são melhores com a IA ligada: ela interpreta a pergunta e reúne os estudos em uma só resposta. Sem ela, a página só busca. Na primeira vez, baixa mais de 1 GB, e suas perguntas não saem deste computador.",start:"Ligar a IA neste navegador",preparing:"Preparando a IA…",nogpu:"Este navegador não consegue rodar a IA (precisa de WebGPU). A busca continua funcionando. Tente o Chrome ou o Edge atualizado em um computador.",noload:"Não foi possível carregar a IA. A busca continua funcionando. Confira a conexão e a memória livre, e tente de novo.",excerpt:"Trecho original do resumo:",noart:"Ideia deste projeto, sem artigo.",noanswer:"A IA não encontrou a resposta nos artigos. Isto é o mais próximo:",hint:"Escreva sua pergunta",thinking:"Lendo os estudos…",empty:"Os estudos daqui não respondem a isso.",cut:n=>n===1?"1 frase foi removida por não ter fonte válida.":`${n} frases foram removidas por não terem fonte válida.`,offline:"O modelo não respondeu. O Ollama está ligado? Enquanto isso, é isto que os artigos dizem:",broken:"O modelo deu uma resposta que não dá para usar. É isto que os artigos dizem:",found:"O que os artigos dizem:",
+chOne:"Desafio",chTitle:"Desafios futuros",chText:"O que os próprios estudos dizem que ainda falta resolver.",
+ex:["O que é uma persona sintética?","Como usar em anúncios e embalagem?","Funciona com dados do Brasil?","Quais são os desafios futuros?"],
+usesTitle:"Resultados por uso",usesText:"Quantos estudos funcionaram, funcionaram em parte ou não funcionaram em cada uso.",
+see:n=>n===1?"Ver 1 estudo":`Ver ${n} estudos`,
+studiesTitle:"Os estudos",studiesText:"Abra um estudo para ver os números, os desafios que ele aponta e o que ele verificou.",use:"Uso",result:"Resultado",country:"País",search:"Buscar",all:"Todos",
+res:{worked:"✓ Funcionou",partly:"! Em parte",failed:"✗ Não funcionou"},count:n=>n===1?"1 estudo":`${n} estudos`,none:"Nenhum estudo encontrado. Limpe um filtro.",lesson:"Os autores recomendam",checks:"O que o estudo verificou",
+ck:{real_people:"Comparou com pessoas reais",baseline:"Comparou com uma alternativa mais simples",beyond_average:"Olhou além da média",variation:"Verificou a variedade das respostas",several_models:"Testou mais de um modelo",new_data:"Usou dados que a IA não podia conhecer"},unknown:"não encontrado na parte que foi lida",
+status:{"peer-reviewed":"revisado por pares",preprint:"preprint, ainda sem revisão por pares","working-paper":"texto para discussão",report:"relatório de empresa"},open:"Abrir o estudo original",read:(r,d,b)=>`Leitura: ${({abstract:"resumo",article:"artigo","abstract and article":"resumo e artigo","article in the repository":"artigo no repositório"})[r]||r}, em ${d}. ${b?`Revisado por ${b}.`:"Ainda sem revisão de uma pessoa."}`,
+howTitle:"Sobre as informações",how:["A explicação vem das páginas indicadas ao lado de cada texto. Os números dos exemplos não foram verificados por este projeto.","As fichas foram escritas por uma IA a partir dos estudos originais. Cada uma diz o que foi lido: o resumo, o artigo ou os dois.","Funcionou, em parte ou não funcionou: classificação feita pela IA a partir dos resultados relatados pelos autores.","Nenhuma pessoa revisou as fichas ainda. Abra o original antes de citar.","Os artigos foram selecionados. Este projeto não é uma revisão sistemática de literatura."],foot:d=>`Última atualização: ${d}.`}};
+const C={USA:"Estados Unidos",Germany:"Alemanha",Lithuania:"Lituânia",France:"França",Brazil:"Brasil",Several:"Vários","Not stated":"Não informado",Chile:"Chile","United Kingdom":"Reino Unido"};
+let lang="en",L=T.en;const place=c=>lang==="pt"?C[c]||c:c,opened=new Set;
+const get=k=>{try{return localStorage.getItem(k)}catch{return null}},put=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const day=d=>new Date(d+"T12:00").toLocaleDateString(lang==="pt"?"pt-BR":"en",{day:"numeric",month:"long",year:"numeric"});
+const cap=x=>x[0].toUpperCase()+x.slice(1);
+const num=v=>lang==="pt"?v.replace(/[.,]/g,c=>c==="."?",":".").replace(" vs "," × ").replace(" to "," a "):v;
+const name=id=>{const s=D.studies.find(x=>x.id===id);if(!s)return area(id)?L.nav[4]:L.nav[1];return s.authors.startsWith("arXiv")?s.authors:`${s.authors.split(/ et al|,| and | \(/)[0]} ${s.year}`};
+const VIEWS=["inicio","sobre","sintese","estudos","aplicacoes","desafios"];
+function view(focus){const h=location.hash.slice(1),v=VIEWS.includes(h)?h:"inicio";for(const x of VIEWS)$("v-"+x).hidden=x!==v;for(const a of $("nav").children)a.getAttribute("href")==="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current");if(focus){scrollTo(0,0);$("main").focus({preventScroll:true})}}
+function show(v,id){const jump=()=>{const e=id&&$(id);if(e){e.scrollIntoView({block:"start"});(e.querySelector("summary")||e).focus({preventScroll:true})}};if(small.matches)toggle(false);if(location.hash!=="#"+v){addEventListener("hashchange",()=>setTimeout(jump),{once:true});location.hash=v}else jump()}
+const area=id=>id==="applications"||D.guide.applications.some(a=>a.id===id);
+function go(id){if(!D.studies.some(s=>s.id===id))return area(id)?show("aplicacoes",$("area-"+id)?"area-"+id:""):show("sobre",$("p-"+id)?"p-"+id:"");$("use").value=$("result").value=$("country").value=$("search").value="";opened.add(id);list();show("estudos",id)}
+let hero=false;new IntersectionObserver(([e])=>{hero=e.isIntersecting;$("open").hidden=hero||!$("chat").hidden}).observe($("ask"));
+const small=matchMedia("(max-width:720px)");
+function toggle(on){$("chat").hidden=!on;$("open").hidden=on||hero;$("open").setAttribute("aria-expanded",on);if(on){if(!$("log").children.length)greet();$("q").focus({preventScroll:true})}else $(hero?"hq":"open").focus({preventScroll:true})}
+function chips(){const d=el("div","","chips");d.append(...L.ex.map(x=>{const b=el("button",x);b.type="button";b.onclick=()=>send(x);return b}));return d}
+function greet(){bubble(el("p",L.hello));$("log").append(chips())}
+function refs(urls){const d=el("div",L.ref,"ref");d.append(...urls.map(u=>{const a=el("a",new URL(u).hostname.replace("www.",""));a.href=u;a.target="_blank";a.rel="noopener";return a}));return d}
+function app(a){const x=el("article"),p=el("div","","proof");x.append(el("h3",a.name[lang]),el("p",a.text[lang]));if(a.evidence)p.append(el("b",L.tested,"pill worked"),el("p",a.evidence.text[lang]),refs(a.evidence.sources));else p.append(el("b",L.idea,"pill idea"));x.append(p);return x}
+function guide(){const G=D.guide;$("aboutText").textContent=`${L.title}. ${L.how.at(-1)}`;$("shortText").textContent=G.what[0].text[lang];$("mini").replaceChildren(...G.steps.map(s=>el("li",s.name[lang])));
+ $("finds").replaceChildren(...D.boards[0].insights.map((x,i)=>{const li=el("li"),a=el("a");a.href="#sintese";a.onclick=e=>{e.preventDefault();show("sintese","in-"+i)};a.append(el("span",x.title[lang]),el("small",L.many(new Set(x.facts.map(f=>f.study)).size)));li.append(a);return li}));
+ $("apps-home").replaceChildren(...["products","marketing","health"].map(i=>app(G.applications.find(a=>a.id===i).ideas[i==="marketing"?1:0])));$("areas").replaceChildren(...G.applications.flatMap(a=>{const d=el("div","","apps");d.append(...a.ideas.map(app));const h=el("h3",a.name[lang],"area");h.id="area-"+a.id;h.tabIndex=-1;return[h,d]}));$("care").querySelector("ul").replaceChildren(...G.care.map(c=>{const li=el("li");li.append(el("span",c.text[lang]));if(c.sources.length)li.append(refs(c.sources));return li}));
+ $("what").replaceChildren(...G.what.flatMap(p=>[el("p",p.text[lang]),refs(p.sources)]));
+ $("kinds").replaceChildren(...G.kinds.map(k=>{const a=el("article");a.append(el("h3",k.name[lang]),el("p",k.text[lang]),refs(k.sources));return a}));
+ $("steps").replaceChildren(...G.steps.map(s=>{const li=el("li");li.append(el("b",s.name[lang]),el("p",s.text[lang]),refs(s.sources));return li}));
+ $("limits").replaceChildren(...G.limits.map(l=>{const li=el("li");li.append(el("span",l.text[lang]),refs(l.sources));return li}))}
+function sources(label,ids){const d=el("div",label,"src");d.append(...ids.map(i=>{const b=el("button",name(i));b.type="button";b.onclick=()=>go(i);return b}));return d}
+const cite=id=>{const b=el("button",name(id));b.type="button";b.onclick=()=>go(id);return b};
+function insights(){const b=D.boards[+$("board").value||0];if(!b)return;$("insights").replaceChildren(...b.insights.map((x,i)=>{const a=el("article","","ins"),d=el("div"),part=side=>{const u=el("ul","","facts");for(const f of x.facts.filter(f=>f.side===side)){const li=el("li");li.append(el("span",f.text[lang]),cite(f.study));u.append(li)}return u};a.id="in-"+i;a.tabIndex=-1;
+ d.append(el("h3",x.title[lang]),part("for"));if(x.facts.some(f=>f.side==="against"))d.append(el("h4",L.disagree),part("against"));if(x.note)d.append(el("p",`${L.caution} ${x.note[lang]}`,"note"));a.append(el("b",i+1),d);return a}));$("made").textContent=L.made(b)}
+const norm=x=>x.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const stop=new Set("para com que uma uns das dos como mais pode podem sao esta este isso sobre quais qual the and for with what are can does this that from how which funciona funcionam work works consegue conseguem usar use dados data prever predict persona personas".split(" "));
+const same=D.same;
+const stems=x=>norm(x).split(/[^a-z0-9]+/).filter(w=>w.length>2&&!stop.has(w)).map(w=>w.slice(0,5)).map(w=>same[w]||w);
+const figures=t=>new Set([...t.matchAll(/\d[\d.,]*/g)].map(m=>m[0].replace(/\D/g,"")));
+const INDEX=D.docs.map(d=>{const c=new Map;for(const w of stems(d.find))c.set(w,(c.get(w)||0)+1);return{...d,c,n:[...c.values()].reduce((a,b)=>a+b,0)}}),AVG=INDEX.reduce((a,d)=>a+d.n,0)/INDEX.length;
+function rank(q,k){const ws=[...new Set(stems(q))];return INDEX.map(d=>({d,s:ws.reduce((s,w)=>{const n=INDEX.filter(o=>o.c.has(w)).length,f=d.c.get(w)||0;return s+Math.log(1+(INDEX.length-n+.5)/(n+.5))*f*2.2/(f+.3+.9*d.n/AVG)},0)})).filter(r=>r.s>0).sort((a,b)=>b.s-a.s).slice(0,k).map(r=>r.d)}
+function guess(q){const n=norm(q);if(/desaf|challen|futur/.test(n))return"challenges";
+ if(/farma|remedio|bula|pharma|medicine/.test(n)&&!/medicina/.test(n))return"pharmacy";if(/medicin|medic[oa]|saude|pacient|estudant|diagnost|vacin|hospital|health|patient|student|diagnos|doctor|vaccin/.test(n))return"health";if(/embalag|anuncio|marketing|campanha|propaganda|packag|\bads?\b|campaign/.test(n))return"marketing";if(/produto|product/.test(n))return"products";if(/financ|investidor|investor/.test(n))return"finance";
+ if(/limit|nao faz|not do|cannot|substitu|replace/.test(n))return"limit";if(/aplica|usad|para que serve|used|application|applied/.test(n))return"applications";if(/como funciona|como (e|sao) (feit|criad)|how (does )?it work|how (is|are) (it|they) (made|created)|etapa|step/.test(n))return"step";if(/tipos? de persona|kinds? of persona/.test(n))return"kind";
+ if(/o que (e|sao)|what (is|are)|conceito|concept/.test(n)&&/persona|pessoas? sintetic|synthetic pe|simula|agente|agent/.test(n)||/^\W*(personas?|pessoas?) sinteticas?\W*$|^\W*synthetic (personas?|people|person)\W*$/.test(n))return"concept";return""}
+const say=(id,text,en)=>({text,en,ids:[id]}),fromCard=c=>say(c.id,c[lang],c.en);
+function lookup(q){const g=guess(q);if(g==="challenges"){const all=D.challenges.flatMap(c=>c.items),hit=new Set(rank(q.replace(/desafi\w*|futur\w*|challeng\w*/gi,""),6).map(d=>d.id)),some=all.filter(i=>hit.has(i.study));return(some.length?some:D.challenges.map(c=>c.items[0])).slice(0,6).map(i=>say(i.study,i[lang],i.en))}
+ if(g==="applications")return D.guide.applications.map(a=>fromCard(D.cards.find(c=>c.id===a.id+"-1")));
+ if(g)return D.cards.filter(c=>c.id.startsWith(g+"-")||(["health","pharmacy"].includes(g)&&c.id==="care-2")).map(fromCard);
+ return rank(q,4).map(d=>{const s=D.studies.find(s=>s.id===d.id);return s?say(s.id,s.finding[lang],s.finding.en):fromCard(D.cards.find(c=>c.id===d.id))})}
+const said=[];let brain="";
+function bubble(...nodes){const d=el("div","","it");d.append(...nodes);$("log").append(d);d.scrollIntoView({block:"nearest"});return d}
+// Each statement comes with the original sentence closest to it and the address of the article.
+function original(url,en){const x=D.excerpts[url];if(!x)return null;const w=new Set(stems(en)),n=x.sentences.map(s=>new Set(stems(s).filter(a=>w.has(a))).size),i=n.indexOf(Math.max(...n));return n[i]>1?x.sentences[i]:null}
+// "Fonte: authors (year)", with the link to the article.
+function signed(url){const s=D.studies.find(s=>s.url===url)||D.guide.references[url];const a=lang==="pt"?s.authors.replace(/ and /g," e "):s.authors;return!s.year?a:a.endsWith(")")?`${a.slice(0,-1)}, ${s.year})`:`${a} (${s.year})`}
+function article(url,en){const out=[],q=original(url,en),a=el("a",`${signed(url)} ↗`,"art");if(q){const b=el("blockquote",`“${q}”`);b.lang="en";out.push(el("p",L.excerpt,"cap"),b)}a.href=url;a.target="_blank";a.rel="noopener";const at=el("p",`${L.ref} `,"from"),id=url.match(/arxiv\.org\/(?:abs|html)\/([\d.]+)/),pdf=id?`https://arxiv.org/pdf/${id[1]}`:D.guide.references[url]?.pdf;at.append(a);if(pdf){const f=el("a","PDF ↗","art");f.href=pdf;f.target="_blank";f.rel="noopener";at.append(" · ",f)}out.push(at);return out}
+function proofs(id,en){const s=D.studies.find(s=>s.id===id);if(s)return article(s.url,`${en} ${s.finding.en}`);const c=D.cards.find(c=>c.id===id);return c.sources.length?c.sources.slice(0,2).flatMap(u=>article(u,c.en)):[el("p",L.noart,"cap")]}
+const lines=list=>list.flatMap(s=>[el("p",s.text),...s.ids.slice(0,2).flatMap(id=>proofs(id,s.en||""))]);
+// The AI runs in the browser of the visitor. Nothing is sent to a server.
+const LIB="https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/lib/index.js",NAME="Qwen3.5 2B";let engine=null;
+async function start(){const b=$("start"),bar=$("load");b.disabled=true;bar.hidden=false;bar.removeAttribute("value");$("askText").textContent=L.preparing;
+ try{const gpu=await navigator.gpu?.requestAdapter();if(!gpu)throw Error("gpu");const m=await import(LIB);
+  engine=await m.CreateMLCEngine(`Qwen3.5-2B-q4${gpu.features.has("shader-f16")?"f16":"f32"}_1-MLC`,{initProgressCallback:p=>{bar.value=p.progress;$("askText").textContent=`${L.preparing} ${Math.round(p.progress*100)}%`}});
+  brain=NAME;talk();$("q").focus({preventScroll:true})}
+ catch(e){console.error(e);engine=null;talk();$("askText").textContent=e.message==="gpu"?L.nogpu:L.noload}
+ b.disabled=false;bar.hidden=true}
+// A small model needs the records in the language of the question.
+const tongue=q=>{const n=` ${norm(q)} `,c=r=>(n.match(r)||[]).length,en=c(/\b(what|how|does|is|are|the|which|can|why|with|work|in|of)\b/g),pt=c(/\b(o|que|como|e|sao|quais|qual|funciona|com|de|do|da|dos|no|na|em|para|uma?|os|as)\b/g)+/[ãõçáéíóúâêô]/i.test(q);return en===pt?lang:en>pt?"en":"pt"};
+// When the page recognizes the subject, it says which records answer it.
+const known=q=>guess(q)||L.ex.includes(q)?[...new Set(lookup(q).flatMap(s=>s.ids))].slice(0,6):[];
+async function think(q){const ids=known(q),doc=i=>INDEX.find(d=>d.id===i),way=tongue(q),group=ids.length?ids.map(doc):[...new Set([...rank(q,5),...(said.length?rank([q,said.at(-1)].join(" "),5):[])])].slice(0,5),say={example:group[0]?.id,language:D.languages[way],records:group.map(d=>d.record[way]).join("\n\n"),history:said.length?`\nEARLIER QUESTIONS: ${said.slice(-3).join(" | ")}\n`:"",question:q};if(!group.length)return{sentences:[],dropped:0};
+ const r=await engine.chat.completions.create({messages:[{role:"user",content:D.prompt.replace(/\{(language|records|history|question|example)\}/g,(_,k)=>say[k])}],temperature:0,max_tokens:700,extra_body:{enable_thinking:false},response_format:{type:"json_object",schema:JSON.stringify({type:"object",properties:{sentences:{type:"array",minItems:ids.length?1:0,maxItems:4,items:{type:"object",properties:{text:{type:"string"},studies:{type:"array",items:{type:"string",enum:group.map(d=>d.id)}}},required:["text","studies"]}}},required:["sentences"]})}});
+ const all=JSON.parse(r.choices[0].message.content).sentences.slice(0,4).map(s=>({...s,text:String(s.text||"").replace(/^\s*(\d[.)]|[-•])\s+/,"")})),ok=all.filter(s=>{const c=(s.studies||[]).map(i=>group.find(d=>d.id===i));if(!s.text||!c.length||c.some(d=>!d))return false;const real=figures(c.map(d=>d.proof).join(" "));return[...figures(s.text)].every(n=>real.has(n))});return{sentences:ok,dropped:all.length-ok.length}}
+$("start").onclick=start;
+async function send(q){q=q.trim();if(!q||$("send").disabled)return;if($("chat").hidden)toggle(true);$("log").append(el("p",q,"me"));$("q").value="";$("send").disabled=true;
+ const plain=why=>{const f=lookup(q);return f.length?[el("p",why,"note"),...lines(f)]:[el("p",L.empty)]};let wait;
+ if(!brain)wait=bubble(...plain(L.found));
+ else{wait=bubble(el("p",L.thinking));let out;
+  try{let j;if(engine)j=await think(q);else{const r=await fetch("api/ask",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q,history:said.slice(-3),language:tongue(q),only:known(q)})});j=await r.json();if(!r.ok)throw Error(j.error)}
+   out=j.sentences.length?lines(j.sentences.map(s=>({text:s.text,ids:s.studies}))):plain(known(q).length?L.found:L.noanswer);if(j.dropped&&j.sentences.length)out.push(el("p",L.cut(j.dropped),"note"))}
+  catch(e){console.error(e);if(engine)out=plain(L.broken);else{brain="";talk();out=plain(L.offline)}}wait.replaceChildren(...out)}
+ $("log").scrollTop=wait.previousElementSibling.offsetTop-$("log").offsetTop-10;said.push(q);$("send").disabled=false;if(!small.matches)$("q").focus({preventScroll:true})}
+$("form").onsubmit=e=>{e.preventDefault();send($("q").value)};$("ask").onsubmit=e=>{e.preventDefault();const q=$("hq").value;$("hq").value="";send(q)};
+$("open").onclick=()=>toggle(true);$("close").onclick=()=>toggle(false);$("clear").onclick=()=>{said.length=0;$("log").replaceChildren();greet();$("q").focus()};
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("chat").hidden)toggle(false)});addEventListener("hashchange",()=>view(true));
+function talk(){$("aiGuide").hidden=!location.hostname.endsWith(".github.io");$("aiGuide").href=`docs/${lang==="pt"?"pt/":""}ai.html`;$("aiGuide").textContent=L.aiGuide;$("askText").textContent=brain?L.askOn(brain):L.askOff;$("start").textContent=L.start;$("start").hidden=!!brain;for(const i of["q","hq"]){$(i).placeholder=L.hint;$(i).setAttribute("aria-label",L.hint)}$("close").setAttribute("aria-label",L.close);$("hero").querySelector(".chips")?.replaceWith(chips());
+ $("challenges").replaceChildren(...D.challenges.map(c=>{const a=el("article"),u=el("ul","","facts");u.append(...c.items.map(i=>{const li=el("li");li.append(el("span",i[lang]),cite(i.study));return li}));a.append(el("h3",c[lang]),u);return a}))}
+function card(s){const d=el("details","","study"),m=el("summary");d.id=s.id;d.open=opened.has(s.id);d.ontoggle=()=>d.open?opened.add(s.id):opened.delete(s.id);
+ m.append(el("span",L.res[s.result],"pill "+s.result),el("span",s.finding[lang],"find"),el("span",`${lang==="pt"?s.authors.replace(" and "," e "):s.authors}, ${s.year} · ${s.country.map(place).join(", ")}`,"meta"));
+ const b=el("div","","body"),n=el("div","","nums");for(const x of s.numbers){const i=el("div");i.append(el("b",num(x.value)),el("span",x[lang]));n.append(i)}
+ const u=el("p","","use");if(s.recommendation)u.append(el("b",L.lesson),s.recommendation[lang]);
+ const c=el("ul","","checks");for(const[k,v]of Object.entries(s.checks)){const li=el("li","",v.answer==="unknown"?"un":""),t=el("div",L.ck[k]);t.append(el("small",v.answer==="unknown"?L.unknown:lang==="en"?v.why:""));li.append(el("i",{yes:"✓",no:"✗",unknown:"?"}[v.answer]),t);c.append(li)}
+ const a=el("a",L.open);a.href=s.url;a.target="_blank";a.rel="noopener";const title=el("p");title.append(el("i",s.title));title.lang="en";
+ if(s.numbers.length)b.append(n);if(s.recommendation)b.append(u);for(const x of s.challenges){const k=el("p","","use");k.append(el("b",L.chOne),x.text[lang]);b.append(k)}b.append(el("b",L.checks),c);if(s.note)b.append(el("p",s.note[lang],"note"));b.append(title,el("p",cap(`${L.status[s.status]}. ${L.read(s.read,day(s.checked),s.reviewed_by)}`),"note"),a);d.append(m,b);return d}
+function list(){const q=norm($("search").value.trim()),f=D.studies.filter(s=>(!$("use").value||s.uses.includes($("use").value))&&(!$("result").value||s.result===$("result").value)&&(!$("country").value||s.country.includes($("country").value))&&(!q||norm([s.title,s.authors,s.models,s.finding[lang],...s.country.map(place)].join(" ")).includes(q))).sort((a,b)=>b.year-a.year||a.id.localeCompare(b.id));
+ $("count").textContent=f.length?L.count(f.length):L.none;$("list").replaceChildren(...f.map(card))}
+function fill(id,rows){const v=$(id).value;$(id).replaceChildren(new Option(L.all,""),...rows.map(([a,b])=>new Option(b,a)));$(id).value=v}
+function draw(){document.documentElement.lang=lang==="pt"?"pt-BR":"en";document.title="Persona Evidence";for(const e of document.querySelectorAll("[data-t]"))e.textContent=L[e.dataset.t];$("lang").textContent=lang==="pt"?"English":"Português";$("intro").textContent=L.intro(D.studies.length);$("nav").replaceChildren(...VIEWS.map((h,i)=>{const a=el("a",L.nav[i]);a.href="#"+h;return a}));guide();view();
+ const keep=$("board").value;$("board").replaceChildren(...D.boards.map((b,i)=>new Option(b.model,i)));$("board").value=keep||"0";$("boards").hidden=D.boards.length<2;insights();
+ talk();
+ $("uses").replaceChildren(...D.uses.map(u=>{const li=el("li"),c=el("span","","tally"),b=el("button",L.see(u.studies.length),"text");for(const[r,n]of Object.entries(u.counts))c.append(el("span",`${L.res[r]}: ${n}`,`pill ${r}${n?"":" zero"}`));b.type="button";b.onclick=()=>{$("use").value=u.id;$("result").value=$("country").value=$("search").value="";list();$("studies").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};li.append(el("b",u[lang]),c,b);return li}));
+ const known=D.uses.map(u=>[u.id,u[lang]]);fill("use",known);fill("result",Object.entries(L.res));fill("country",[...new Set(D.studies.flatMap(s=>s.country))].map(c=>[c,place(c)]).sort((a,b)=>a[1].localeCompare(b[1])));
+ $("how").replaceChildren(...L.how.map(x=>el("li",x)));$("foot").textContent=L.foot(day(D.studies.map(s=>s.checked).sort().at(-1)));list()}
+fetch("api/model").then(r=>r.ok?r.json():0).then(j=>{brain=j?.model||"";talk()}).catch(()=>{});$("board").onchange=insights;
+for(const i of["use","result","country"])$(i).onchange=list;$("search").oninput=list;
+function set(l){lang=l;L=T[l];draw()}$("lang").onclick=()=>{set(lang==="pt"?"en":"pt");put("lang",lang);$("log").replaceChildren();said.length=0;if(!$("chat").hidden)greet()};set(get("lang")||(navigator.language.startsWith("pt")?"pt":"en"));
+}
+</script>
+</body></html>

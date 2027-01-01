@@ -1,0 +1,53 @@
+id: li-catch-2025
+title: LLM Generated Persona is a Promise with a Catch
+authors: Li, Chen, Namkoong and Peng
+year: 2025
+url: https://arxiv.org/abs/2503.16527
+status: peer-reviewed
+uses:
+- elections
+- opinion
+country:
+- USA
+models: Athene 70B, Llama 3.1 8B and 70B, Mixtral 8x7B, Nemotron 70B, Qwen 2.5
+result: failed
+finding:
+  en: Personas made only with census data gave the results closest to reality. The more content the AI
+    wrote for the persona, the more the simulated vote moved to the left.
+  pt: Personas feitas só com dados do censo deram os resultados mais próximos da realidade. Quanto mais
+    conteúdo a IA escreveu para a persona, mais o voto simulado foi para a esquerda.
+numbers:
+- value: '3'
+  en: elections simulated, 2016, 2020 and 2024, with the same drift
+  pt: eleições simuladas, 2016, 2020 e 2024, com o mesmo desvio
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: Election results and Pew surveys (OpinionQA)
+  baseline:
+    answer: 'yes'
+    why: Personas with census data only
+  beyond_average:
+    answer: 'yes'
+    why: Results by state
+  variation:
+    answer: unknown
+  several_models:
+    answer: 'yes'
+    why: Six models
+  new_data:
+    answer: unknown
+read: article
+also_read: []
+checked: '2027-01-01'
+version: 1
+note:
+  en: In the 2024 simulation with Llama 3.1 70B, every US state voted Democratic.
+  pt: Na simulação de 2024 com o Llama 3.1 70B, todos os estados dos EUA votaram nos democratas.
+reviewed_by: null
+challenges:
+- theme: personas
+  text:
+    en: There is still no rigorous and systematic science of how to create personas.
+    pt: Ainda falta uma ciência rigorosa e sistemática de como criar personas.

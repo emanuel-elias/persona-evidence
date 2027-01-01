@@ -1,0 +1,49 @@
+id: von-der-heyde-2025
+title: Vox Populi, Vox AI? Using Large Language Models to Estimate German Vote Choice
+authors: von der Heyde, Haensch and Wenz
+year: 2025
+url: https://arxiv.org/abs/2407.08563
+status: peer-reviewed
+uses:
+- elections
+- groups
+country:
+- Germany
+models: GPT-3.5
+result: failed
+finding:
+  en: GPT-3.5 did not predict vote choice accurately and leaned towards the Green and Left parties. It
+    captured typical voter groups, such as partisans, but missed the many factors behind individual choices.
+  pt: O GPT-3.5 não previu bem o voto e pendeu para os partidos Verde e A Esquerda. Captou grupos típicos
+    de eleitores, como os partidários, mas não os vários fatores por trás das escolhas individuais.
+numbers: []
+recommendation: null
+checks:
+  real_people:
+    answer: 'yes'
+    why: German Longitudinal Election Study, 2017
+  baseline:
+    answer: unknown
+  beyond_average:
+    answer: 'yes'
+    why: Compared totals and subgroups
+  variation:
+    answer: unknown
+  several_models:
+    answer: 'no'
+    why: GPT-3.5 only
+  new_data:
+    answer: unknown
+read: abstract
+also_read: []
+checked: '2027-01-01'
+version: 1
+note: null
+reviewed_by: null
+challenges:
+- theme: groups
+  text:
+    en: Opinions are not equally represented in the models, which limits their use to estimate public
+      opinion.
+    pt: As opiniões não estão representadas por igual nos modelos, o que limita o uso para estimar a opinião
+      pública.
