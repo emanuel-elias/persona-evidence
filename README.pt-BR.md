@@ -141,7 +141,7 @@ pev update                # rascunha fichas, para você corrigir e aceitar
 | `src/persona_evidence/` | O código |
 | `docs/` | Documentação em inglês e português |
 
-## Author
+## Autor da plataforma Persona Evidence
 
 **Emanuel Elias**
 
@@ -149,4 +149,6 @@ pev update                # rascunha fichas, para você corrigir e aceitar
 
 <https://www.linkedin.com/in/emanuel-elias/>
 
-Código e fichas: MIT. Os artigos são dos autores, e aqui ficam só os links e resumos curtos.
+## Licença
+
+Código e fichas: MIT. Os artigos citados pertencem aos pesquisadores que os escreveram. Aqui ficam só links, resumos curtos e trechos.

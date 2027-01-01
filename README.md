@@ -141,7 +141,7 @@ pev update                # draft records, for you to correct and accept
 | `src/persona_evidence/` | The code |
 | `docs/` | Documentation in English and Portuguese |
 
-## Author
+## Author of the Persona Evidence platform
 
 **Emanuel Elias**
 
@@ -149,5 +149,6 @@ pev update                # draft records, for you to correct and accept
 
 <https://www.linkedin.com/in/emanuel-elias/>
 
+## License
 
-Code and records: MIT. The papers belong to their authors, and only links and short summaries are stored here.
+Code and records: MIT. The cited articles belong to the researchers who wrote them. Only links, short summaries and excerpts are stored here.
