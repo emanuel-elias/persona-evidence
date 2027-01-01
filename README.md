@@ -78,7 +78,7 @@ There is no server and no paid key:
 
 **Answers are better with the AI on.** It interprets the question and brings several studies together in one answer. Without it, the page only searches for words.
 
-To turn it on: open the page in the browser you prefer (Chrome, Edge, Opera or Brave), click **Ask a question** and then **Turn on the AI in this browser**, and wait for 100%. See the [full guide](docs/ai.md). Personally, I prefer Brave.
+To turn it on: open the page in the browser you prefer (Chrome, Edge, Opera or Brave), click **Ask a question** and then **Turn on the AI in this browser**, and wait for 100%. See the [full guide](docs/ai.md).
 
 The first time, the AI downloads more than 1 GB, which stays saved in the browser. It needs an updated browser with WebGPU, on a computer. On Linux, Firefox does not turn on the AI by default yet, but the search works. The questions do not leave the visitor's computer.
 
