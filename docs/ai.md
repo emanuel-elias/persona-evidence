@@ -17,7 +17,7 @@ The comparison describes how each option works. The quality of the answers has n
 
 There is nothing to install and no account to create.
 
-1. Open the [platform](https://emanuel-elias.github.io/persona-evidence/) in the browser you prefer (Chrome, Edge, Opera, Brave or Firefox), updated and on a computer. Personally, I prefer Brave.
+1. Open the [platform](https://emanuel-elias.github.io/persona-evidence/) in the browser you prefer (Chrome, Edge, Opera or Brave), updated and on a computer. Personally, I prefer Brave.
 2. Click **Ask a question**.
 3. Click **Turn on the AI in this browser**.
 4. Wait for 100%. The first time downloads more than 1 GB. After that, the model stays saved in the browser.

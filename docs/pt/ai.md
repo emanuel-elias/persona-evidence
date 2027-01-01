@@ -17,7 +17,7 @@ A comparação descreve como cada opção funciona. A qualidade das respostas ai
 
 Não precisa instalar nada nem criar conta.
 
-1. Abra a [plataforma](https://emanuel-elias.github.io/persona-evidence/) no navegador de sua preferência (Chrome, Edge, Opera, Brave ou Firefox), atualizado e em um computador. Particularmente, eu prefiro o Brave.
+1. Abra a [plataforma](https://emanuel-elias.github.io/persona-evidence/) no navegador de sua preferência (Chrome, Edge, Opera ou Brave), atualizado e em um computador. Particularmente, eu prefiro o Brave.
 2. Clique em **Conversar**.
 3. Clique em **Ligar a IA neste navegador**.
 4. Espere chegar a 100%. Na primeira vez, baixa mais de 1 GB. Depois, o modelo fica guardado no navegador.
