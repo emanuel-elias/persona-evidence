@@ -141,4 +141,13 @@ pev update                # draft records, for you to correct and accept
 | `src/persona_evidence/` | The code |
 | `docs/` | Documentation in English and Portuguese |
 
+## Author
+
+**Emanuel Elias**
+
+<https://emanuelelias.eng.br/>
+
+<https://www.linkedin.com/in/emanuel-elias/>
+
+
 Code and records: MIT. The papers belong to their authors, and only links and short summaries are stored here.
