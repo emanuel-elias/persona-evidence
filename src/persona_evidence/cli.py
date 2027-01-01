@@ -58,7 +58,8 @@ class Page(SimpleHTTPRequestHandler):
 
     def do_GET(self) -> None:
         if self.path == "/api/model":
-            self.reply(200, {"model": Model().name})
+            model = Model()
+            self.reply(200, {"model": model.name if model.ready() else ""})
         else:
             super().do_GET()
 
@@ -87,7 +88,7 @@ def serve(args) -> None:
     folder = site.build().parent
     handler = functools.partial(Page, directory=str(folder))
     try:
-        server = ThreadingHTTPServer(("127.0.0.1", args.port), handler)
+        server = ThreadingHTTPServer((args.host, args.port), handler)
     except OSError:
         raise SystemExit(f"Port {args.port} is in use, maybe by an older pev serve. Close it with "
                          "Ctrl+C in its terminal, or run: pkill -f 'pev serve'") from None
@@ -265,7 +266,10 @@ def main(argv: list[str] | None = None) -> None:
         command.set_defaults(run=function)
         return command
 
-    add("serve", serve, "open the page").add_argument("--port", type=int, default=8020)
+    command = add("serve", serve, "open the page")
+    command.add_argument("--port", type=int, default=8020)
+    command.add_argument("--host", default="127.0.0.1",
+                         help="only this computer by default; the container uses 0.0.0.0")
     add("show", show, "validate the catalog and print the conclusions")
     add("build", lambda a: print(f"Created {site.build()}"), "create the page in site/")
     command = add("insights", cross, "cross the studies with two models")

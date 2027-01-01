@@ -20,6 +20,7 @@ Abra <http://localhost:8020>.
 - [Como as fichas são feitas](method.md)
 - [Os estudos](studies.md)
 - [Como incluir estudos novos](update.md)
+- [Docker](docker.md)
 - [Como mudar o projeto](development.md)
 
 ```{toctree}
@@ -32,6 +33,7 @@ insights
 method
 studies
 update
+docker
 development
 reference
 ```

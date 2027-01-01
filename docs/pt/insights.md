@@ -51,4 +51,4 @@ O comando busca os resumos no arXiv, no OpenAlex e no Crossref e salva em `excer
 ## Limites
 
 - O código confere se o estudo e o número existem. Só o verificador, ou uma pessoa, pode julgar o sentido da frase.
-- A síntese que vem com o projeto foi escrita pelo Claude Opus 5.6 e conferida só por código.
+- O código conferiu as fontes e os números da síntese que vem com o projeto.

@@ -20,6 +20,7 @@ Open <http://localhost:8020>.
 - [How the records are made](method.md)
 - [The studies](studies.md)
 - [How to add new studies](update.md)
+- [Docker](docker.md)
 - [How to change the project](development.md)
 
 ```{toctree}
@@ -32,6 +33,7 @@ insights
 method
 studies
 update
+docker
 development
 reference
 ```

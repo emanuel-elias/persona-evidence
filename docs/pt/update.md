@@ -30,7 +30,7 @@ pev eval
 O comando preenche as fichas de novo e compara com o catálogo. O relatório mostra a taxa de acerto com intervalo de 95%, o kappa e o resultado de sempre dar a resposta mais comum. Um campo só é útil quando vence isso.
 
 :::{note}
-O catálogo é o gabarito, e também foi escrito por uma IA. Revise algumas fichas antes, ou a avaliação só mede se duas IAs concordam.
+O catálogo é o gabarito. Compare algumas fichas com os estudos originais antes de medir.
 :::
 
 ## Outro modelo

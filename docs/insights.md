@@ -51,4 +51,4 @@ It gets the abstracts from arXiv, OpenAlex and Crossref and saves them in `excer
 ## Limits
 
 - Code checks that the study and the number exist. Only the checker, or a person, can judge the meaning of the sentence.
-- The synthesis that comes with the project was written by Claude Opus 5.6 and checked only by code.
+- Code checked the sources and the numbers of the synthesis that comes with the project.

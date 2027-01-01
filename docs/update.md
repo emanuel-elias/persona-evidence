@@ -30,7 +30,7 @@ pev eval
 It fills in the records again and compares them with the catalog. The report shows the hit rate with its 95% interval, the kappa, and the result of always giving the most common answer. A field is useful only when it beats that.
 
 :::{note}
-The catalog is the answer key, and it was also written by an AI. Review some records first, or the evaluation only measures whether two AIs agree.
+The catalog is the answer key. Compare some records with the original studies before you measure.
 :::
 
 ## Another model

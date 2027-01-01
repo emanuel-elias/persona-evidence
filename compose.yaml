@@ -1,0 +1,32 @@
+# Only the page and the search:   docker compose up --build
+# With the AI (Ollama):           docker compose --profile ai up --build
+services:
+  app:
+    build: .
+    image: persona-evidence
+    init: true
+    ports: ["127.0.0.1:8020:8020"]   # only this computer can open it
+    environment:
+      PEV_URL: http://ollama:11434/v1
+      PEV_MODEL: ${PEV_MODEL:-qwen3.5:4b}
+
+  ollama:
+    profiles: [ai]
+    image: ollama/ollama
+    volumes: ["ollama:/root/.ollama"]   # the model is downloaded only once
+    healthcheck:
+      test: [CMD, ollama, list]
+      interval: 5s
+      retries: 12
+
+  # Downloads the model and stops.
+  model:
+    profiles: [ai]
+    image: ollama/ollama
+    entrypoint: [ollama, pull, "${PEV_MODEL:-qwen3.5:4b}"]
+    environment: { OLLAMA_HOST: "http://ollama:11434" }
+    depends_on:
+      ollama: { condition: service_healthy }
+
+volumes:
+  ollama:

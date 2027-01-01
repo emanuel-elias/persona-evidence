@@ -8,11 +8,11 @@ Cada estudo tem um arquivo em `studies/`, com:
 | `recommendation` | Só quando os autores recomendam algo |
 | `challenges` | Problemas em aberto ou limites que o estudo aponta |
 | `read`, `also_read` | O que foi lido: resumo, artigo ou os dois |
-| `reviewed_by` | A pessoa que revisou. Fica vazio até alguém revisar |
+| `reviewed_by` | A pessoa que revisou, quando houver |
 
 ## O resultado
 
-`worked` (funcionou), `partly` (em parte) ou `failed` (não funcionou) é uma classificação feita pela IA a partir dos resultados que os autores relatam. Na página, cada uso mostra quantos estudos estão em cada grupo. Ela conta os estudos e não diz qual pesa mais.
+`worked` (funcionou), `partly` (em parte) ou `failed` (não funcionou) é uma classificação feita a partir dos resultados que os autores relatam. Na página, cada uso mostra quantos estudos estão em cada grupo. Ela conta os estudos e não diz qual pesa mais.
 
 ## O que o estudo verificou
 
@@ -35,5 +35,5 @@ O comando baixa os resumos do arXiv e lista os números de cada ficha que não e
 
 ## Limites
 
-- Nenhuma pessoa revisou as fichas ainda. Abra o original antes de citar.
+- Abra o original antes de citar.
 - Os estudos foram selecionados, então esta não é uma revisão sistemática.

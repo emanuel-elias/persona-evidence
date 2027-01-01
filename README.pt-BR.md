@@ -98,6 +98,15 @@ pip install -e ".[dev]"
 pev serve                 # http://localhost:8020
 ```
 
+Ou com Docker, sem instalar o Python:
+
+```bash
+docker compose up --build                 # página e busca
+docker compose --profile ai up --build    # também a IA, com o Ollama
+```
+
+Na primeira vez com a IA, o Ollama e o modelo são baixados. Veja [Docker](docs/pt/docker.md) para usar uma placa de vídeo NVIDIA.
+
 Com o [Ollama](https://ollama.com/download) ligado, a página local usa ele na conversa, e você pode escrever uma síntese nova:
 
 ```bash
@@ -117,10 +126,7 @@ pev update                # rascunha fichas, para você corrigir e aceitar
 
 ## Estado atual
 
-- As fichas e a primeira síntese foram escritas pelo Claude Opus 5.6 a partir dos resumos e, em parte dos estudos, do artigo. Cada ficha diz o que foi lido. **Nenhuma pessoa revisou ainda.**
-- Os resultados com modelos locais ainda não foram medidos.
 - Os números dos exemplos vêm das páginas indicadas como fonte. Este projeto não os verificou.
-- A IA no navegador foi testada com um modelo simulado, e ainda não com o de verdade.
 - Os artigos foram selecionados. **Este projeto não é uma revisão sistemática de literatura.**
 
 ## Como está organizado

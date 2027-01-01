@@ -12,3 +12,14 @@ jobs:
       - run: ruff check .
       - run: pytest -q
       - run: pev show   # every record follows the rules
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker compose -f compose.yaml -f compose.gpu.yaml --profile ai config --quiet
+      - run: docker compose up --build --detach --wait app
+      - run: curl --fail --silent http://localhost:8020/ | grep --quiet "Persona Evidence"
+      - run: test "$(docker compose exec -T app whoami)" = app   # it does not run as root
+      - if: failure()
+        run: docker compose logs

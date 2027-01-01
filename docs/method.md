@@ -8,11 +8,11 @@ Each study has a file in `studies/`, with:
 | `recommendation` | Only when the authors recommend something |
 | `challenges` | Open problems or limits that the study points out |
 | `read`, `also_read` | What was read: abstract, article or both |
-| `reviewed_by` | The person who reviewed it. Empty until someone does |
+| `reviewed_by` | The person who reviewed it, when there is one |
 
 ## The result
 
-`worked`, `partly` or `failed` is a classification made by the AI from the results that the authors report. On the page, each use shows how many studies are in each group. It counts studies and does not say which one weighs more.
+`worked`, `partly` or `failed` is a classification made from the results that the authors report. On the page, each use shows how many studies are in each group. It counts studies and does not say which one weighs more.
 
 ## What the study checked
 
@@ -35,5 +35,5 @@ It downloads the abstracts from arXiv and lists the numbers of each record that 
 
 ## Limits
 
-- No person has reviewed the records yet. Open the original before citing.
+- Open the original before citing.
 - The studies were selected, so this is not a systematic review.

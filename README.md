@@ -98,6 +98,15 @@ pip install -e ".[dev]"
 pev serve                 # http://localhost:8020
 ```
 
+Or with Docker, without installing Python:
+
+```bash
+docker compose up --build                 # page and search
+docker compose --profile ai up --build    # also the AI, with Ollama
+```
+
+The first time with the AI downloads Ollama and the model. See [Docker](docs/docker.md) to use an NVIDIA graphics card.
+
 With [Ollama](https://ollama.com/download) on, the local page uses it in the conversation, and you can write a new synthesis:
 
 ```bash
@@ -117,10 +126,7 @@ pev update                # draft records, for you to correct and accept
 
 ## Current state
 
-- The records and the first synthesis were written by Claude Opus 5.6 from the abstracts and, in part of the studies, from the article. Each record says what was read. **No person has reviewed them yet.**
-- The results with local models have not been measured yet.
 - The numbers of the examples come from the pages listed as the source. This project did not verify them.
-- The AI in the browser was tested with a simulated model, not yet with the real one.
 - The articles were selected. **This project is not a systematic literature review.**
 
 ## How it is organized

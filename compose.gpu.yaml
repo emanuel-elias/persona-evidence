@@ -1,0 +1,9 @@
+# Gives an NVIDIA graphics card to Ollama. Needs the NVIDIA Container Toolkit.
+# docker compose -f compose.yaml -f compose.gpu.yaml --profile ai up --build
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - { driver: nvidia, count: 1, capabilities: [gpu] }

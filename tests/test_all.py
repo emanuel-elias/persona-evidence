@@ -386,3 +386,12 @@ def test_every_source_of_the_conversation_has_authors():
     found, studies = guide.load(), {s.url for s in catalog.load()}
     cited_urls = {url for c in guide.cards(found) for url in c.sources}
     assert cited_urls - studies == set(found.references)
+
+
+@pytest.mark.parametrize("reply,ready", [
+    (httpx.Response(200, json={"data": [{"id": "qwen3.5:4b"}]}), True),
+    (httpx.Response(200, json={"data": [{"id": "other"}]}), False),
+    (httpx.Response(200, json={"data": None}), False), (httpx.Response(500), False)])
+def test_ai_is_offered_only_when_the_model_is_there(reply, ready):
+    client = httpx.Client(transport=httpx.MockTransport(lambda request: reply))
+    assert Model("qwen3.5:4b", client).ready() is ready

@@ -49,6 +49,16 @@ class Model:
         self.url = os.environ.get("PEV_URL", "http://localhost:11434/v1").rstrip("/")
         self.client = client or httpx.Client(timeout=300)
 
+    def ready(self) -> bool:
+        """Is the server on, with this model already downloaded?"""
+        key = os.environ.get("PEV_API_KEY")
+        try:
+            reply = self.client.get(f"{self.url}/models", timeout=2, headers={
+                "Authorization": f"Bearer {key}"} if key else {}).raise_for_status()
+            return self.name in [m.get("id") for m in reply.json()["data"]]
+        except (httpx.HTTPError, ValueError, KeyError, TypeError, AttributeError):
+            return False
+
     def ask(self, prompt: str, schema: dict | None = None) -> dict:
         key = os.environ.get("PEV_API_KEY")
         reply = self.client.post(f"{self.url}/chat/completions", json={
