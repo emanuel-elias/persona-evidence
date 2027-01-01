@@ -78,17 +78,9 @@ Não há servidor nem chave paga:
 
 **As respostas são melhores com a IA ligada.** Ela interpreta a pergunta e reúne vários estudos em uma só resposta. Sem ela, a página só busca por palavras.
 
-Para ligar: abra a página no Chrome ou no Edge, clique em **Conversar**, depois em **Ligar a IA neste navegador**, e espere chegar a 100%. Veja o [guia completo](docs/pt/ai.md).
+Para ligar: abra a página no navegador de sua preferência (Chrome, Edge, Opera, Brave ou Firefox), clique em **Conversar**, depois em **Ligar a IA neste navegador**, e espere chegar a 100%. Veja o [guia completo](docs/pt/ai.md). Particularmente, eu prefiro o Brave.
 
-Na primeira vez, a IA baixa mais de 1 GB, que fica guardado no navegador. Ela precisa de WebGPU, como no Chrome ou no Edge atualizado em um computador. As perguntas não saem do computador do visitante.
-
-## Como publicar a sua cópia
-
-1. Crie um repositório público chamado `persona-evidence` e envie esta pasta.
-2. Em **Settings → Pages → Source**, escolha **GitHub Actions**.
-3. Em **Actions → Pages**, clique em **Run workflow**.
-
-A página abre em `https://SEU-USUARIO.github.io/persona-evidence/` e a documentação em `/docs/`. Depois disso, cada envio atualiza as duas.
+Na primeira vez, a IA baixa mais de 1 GB, que fica guardado no navegador. Ela precisa de um navegador atualizado com WebGPU, em um computador. No Linux, o Firefox ainda não liga a IA por padrão, mas a busca funciona. As perguntas não saem do computador do visitante.
 
 ## Como rodar no seu computador
 

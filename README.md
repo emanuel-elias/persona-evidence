@@ -78,17 +78,9 @@ There is no server and no paid key:
 
 **Answers are better with the AI on.** It interprets the question and brings several studies together in one answer. Without it, the page only searches for words.
 
-To turn it on: open the page in Chrome or Edge, click **Ask a question** and then **Turn on the AI in this browser**, and wait for 100%. See the [full guide](docs/ai.md).
+To turn it on: open the page in the browser you prefer (Chrome, Edge, Opera, Brave or Firefox), click **Ask a question** and then **Turn on the AI in this browser**, and wait for 100%. See the [full guide](docs/ai.md). Personally, I prefer Brave.
 
-The first time, the AI downloads more than 1 GB, which stays saved in the browser. It needs WebGPU, as in an updated Chrome or Edge on a computer. The questions do not leave the visitor's computer.
-
-## Publish your copy
-
-1. Create a public repository called `persona-evidence` and push this folder.
-2. In **Settings → Pages → Source**, choose **GitHub Actions**.
-3. In **Actions → Pages**, click **Run workflow**.
-
-The page opens at `https://YOUR-USER.github.io/persona-evidence/` and the documentation at `/docs/`. After that, each push updates both.
+The first time, the AI downloads more than 1 GB, which stays saved in the browser. It needs an updated browser with WebGPU, on a computer. On Linux, Firefox does not turn on the AI by default yet, but the search works. The questions do not leave the visitor's computer.
 
 ## Run it on your computer
 

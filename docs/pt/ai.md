@@ -17,7 +17,7 @@ A comparação descreve como cada opção funciona. A qualidade das respostas ai
 
 Não precisa instalar nada nem criar conta.
 
-1. Abra a [plataforma](https://emanuel-elias.github.io/persona-evidence/) no Chrome ou no Edge atualizado, em um computador.
+1. Abra a [plataforma](https://emanuel-elias.github.io/persona-evidence/) no navegador de sua preferência (Chrome, Edge, Opera, Brave ou Firefox), atualizado e em um computador. Particularmente, eu prefiro o Brave.
 2. Clique em **Conversar**.
 3. Clique em **Ligar a IA neste navegador**.
 4. Espere chegar a 100%. Na primeira vez, baixa mais de 1 GB. Depois, o modelo fica guardado no navegador.
@@ -48,9 +48,9 @@ A IA responde só com os artigos deste projeto. Se eles não tratam do assunto, 
 
 | O que aparece | O que fazer |
 |---|---|
-| Este navegador não consegue rodar a IA | Atualize o Chrome ou o Edge. No Linux com placa NVIDIA, use o Chrome 147 ou mais novo |
+| Este navegador não consegue rodar a IA | Atualize o navegador. No Linux, o Firefox ainda não liga o WebGPU por padrão. Com placa NVIDIA no Linux, use o Chrome 147 ou mais novo. No Brave, desligue o Shields nesta página e tente de novo |
 | Não foi possível carregar a IA | Confira a internet e o espaço em disco, feche outros programas que usam a placa de vídeo e tente de novo |
 | A resposta demora | Feche outros programas que usam a placa de vídeo, ou use o Ollama |
 | Você está no celular | Use um computador. A busca sem IA funciona no celular |
 
-Para ver se o navegador está pronto, abra `chrome://gpu` e procure a linha **WebGPU**.
+Para ver se o navegador está pronto, abra `chrome://gpu` e procure a linha **WebGPU**. No Firefox, abra `about:support` e procure **WebGPU Default Adapter**.

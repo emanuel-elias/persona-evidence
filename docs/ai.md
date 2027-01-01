@@ -17,7 +17,7 @@ The comparison describes how each option works. The quality of the answers has n
 
 There is nothing to install and no account to create.
 
-1. Open the [platform](https://emanuel-elias.github.io/persona-evidence/) in an updated Chrome or Edge, on a computer.
+1. Open the [platform](https://emanuel-elias.github.io/persona-evidence/) in the browser you prefer (Chrome, Edge, Opera, Brave or Firefox), updated and on a computer. Personally, I prefer Brave.
 2. Click **Ask a question**.
 3. Click **Turn on the AI in this browser**.
 4. Wait for 100%. The first time downloads more than 1 GB. After that, the model stays saved in the browser.
@@ -48,9 +48,9 @@ The AI answers only from the articles of this project. If they do not cover the 
 
 | What appears | What to do |
 |---|---|
-| This browser cannot run the AI | Update Chrome or Edge. On Linux with an NVIDIA card, use Chrome 147 or newer |
+| This browser cannot run the AI | Update the browser. On Linux, Firefox does not turn on WebGPU by default yet. With an NVIDIA card on Linux, use Chrome 147 or newer. In Brave, turn off Shields for this page and try again |
 | The AI could not be loaded | Check the internet and disk space, close other programs that use the graphics card and try again |
 | The answer takes long | Close other programs that use the graphics card, or use Ollama |
 | You are on a phone | Use a computer. Search without AI works on a phone |
 
-To see whether the browser is ready, open `chrome://gpu` and look for the **WebGPU** line.
+To see whether the browser is ready, open `chrome://gpu` and look for the **WebGPU** line. In Firefox, open `about:support` and look for **WebGPU Default Adapter**.
