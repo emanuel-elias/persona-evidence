@@ -78,7 +78,7 @@ Não há servidor nem chave paga:
 
 **As respostas são melhores com a IA ligada.** Ela interpreta a pergunta e reúne vários estudos em uma só resposta. Sem ela, a página só busca por palavras.
 
-Para ligar: abra a página no navegador de sua preferência (Chrome, Edge, Opera ou Brave), clique em **Conversar**, depois em **Ligar a IA neste navegador**, e espere chegar a 100%. Veja o [guia completo](docs/pt/ai.md). Particularmente, eu prefiro o Brave.
+Para ligar: abra a página no navegador de sua preferência (Chrome, Edge, Opera ou Brave), clique em **Conversar**, depois em **Ligar a IA neste navegador**, e espere chegar a 100%. Veja o [guia completo](docs/pt/ai.md).
 
 Na primeira vez, a IA baixa mais de 1 GB, que fica guardado no navegador. Ela precisa de um navegador atualizado com WebGPU, em um computador. No Linux, o Firefox ainda não liga a IA por padrão, mas a busca funciona. As perguntas não saem do computador do visitante.
 
