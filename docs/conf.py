@@ -28,9 +28,14 @@ html_logo = "_static/logo.svg"
 html_show_sphinx = False
 templates_path = ["_templates"]
 html_context = {
+    "author": author,
     "website": "https://emanuelelias.eng.br/",
     "linkedin": "https://www.linkedin.com/in/emanuel-elias/",
 }
+html_sidebars = {"**": [
+    "sidebar/brand.html", "sidebar/search.html", "sidebar/scroll-start.html",
+    "sidebar/navigation.html", "sidebar/scroll-end.html", "sidebar/author.html",
+]}
 html_static_path = ["_static"]
 html_css_files = ["custom.css"]
 html_theme_options = {

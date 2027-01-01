@@ -11,3 +11,5 @@
 .language-button:hover { background: #0e3579; }
 .language-button:focus-visible { outline: 3px solid #ffcf3f; outline-offset: 2px; }
 .bottom-of-page .left-details { display: block; text-align: left; line-height: 1.8; overflow-wrap: anywhere; }
+.sidebar-author { padding: 1rem var(--sidebar-item-spacing-horizontal); border-top: 1px solid var(--color-sidebar-search-border); font-size: 0.875rem; line-height: 1.9; }
+.sidebar-author a { margin-right: 1rem; font-weight: 700; }

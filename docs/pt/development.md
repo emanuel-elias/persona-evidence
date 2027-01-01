@@ -1,7 +1,8 @@
 # Desenvolvimento
 
 ```bash
-pip install -e ".[dev,docs]"
+./install.sh --dev
+source .venv/bin/activate
 ruff check .
 pytest -q
 python docs/build.py

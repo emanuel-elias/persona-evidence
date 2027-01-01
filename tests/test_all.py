@@ -1,5 +1,6 @@
 import json
 import threading
+import tomllib
 from functools import partial
 from http.server import ThreadingHTTPServer
 from pathlib import Path
@@ -395,3 +396,17 @@ def test_every_source_of_the_conversation_has_authors():
 def test_ai_is_offered_only_when_the_model_is_there(reply, ready):
     client = httpx.Client(transport=httpx.MockTransport(lambda request: reply))
     assert Model("qwen3.5:4b", client).ready() is ready
+
+
+def test_page_links_to_the_author(project):
+    text = site.build().read_text()
+    assert 'href="https://emanuelelias.eng.br/"' in text
+    assert 'href="https://www.linkedin.com/in/emanuel-elias/"' in text
+
+
+def test_requirements_match_the_package():
+    root = Path(__file__).parent.parent
+    listed = {line for line in (root / "requirements.txt").read_text().splitlines()
+              if line and not line.startswith("#")}
+    package = tomllib.loads((root / "pyproject.toml").read_text())["project"]["dependencies"]
+    assert listed == set(package)

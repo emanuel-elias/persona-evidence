@@ -13,6 +13,13 @@ jobs:
       - run: pytest -q
       - run: pev show   # every record follows the rules
 
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: ./install.sh
+      - run: .venv/bin/pev build
+
   docker:
     runs-on: ubuntu-latest
     steps:

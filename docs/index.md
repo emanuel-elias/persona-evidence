@@ -7,8 +7,8 @@ The goal is to **democratize the use of AI solutions to simulate people and orga
 ![Persona Evidence](_static/page.png)
 
 ```bash
-pip install -e .
-pev serve
+./install.sh
+.venv/bin/pev serve
 ```
 
 Open <http://localhost:8020>.

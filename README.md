@@ -93,10 +93,18 @@ The page opens at `https://YOUR-USER.github.io/persona-evidence/` and the docume
 ## Run it on your computer
 
 ```bash
-python3 -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
-pev serve                 # http://localhost:8020
+git clone https://github.com/emanuel-elias/persona-evidence.git
+cd persona-evidence
+./install.sh              # creates .venv and installs everything
+.venv/bin/pev serve       # http://localhost:8020
 ```
+
+| Option | What it adds |
+|---|---|
+| `./install.sh --ai` | Downloads the model for [Ollama](https://ollama.com/download), which must be installed |
+| `./install.sh --dev` | The tools to test and to build the documentation |
+
+It needs Python 3.11 or newer, on Linux or macOS. To install by hand, use `pip install -r requirements.txt` and then `pip install -e .`. For the commands below, first run `source .venv/bin/activate`.
 
 Or with Docker, without installing Python:
 

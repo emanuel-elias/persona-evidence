@@ -1,0 +1,4 @@
+# What the project needs to run. The same list is in pyproject.toml, and a test compares them.
+httpx>=0.27
+pydantic>=2.7
+pyyaml>=6

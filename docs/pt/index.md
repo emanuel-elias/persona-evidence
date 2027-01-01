@@ -7,8 +7,8 @@ O objetivo é **democratizar o uso de soluções de IA na simulação de pessoas
 ![Persona Evidence](../_static/page.pt.png)
 
 ```bash
-pip install -e .
-pev serve
+./install.sh
+.venv/bin/pev serve
 ```
 
 Abra <http://localhost:8020>.
